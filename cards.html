@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抽 AI 能力卡</title>
+<style>
+:root { --ink: #172733; --ink-2: #3a4a5e; --ink-3: #64748b; --blue: #2563eb; --violet: #7c3aed; --bg: #eef3fa; }
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; background: radial-gradient(120% 80% at 50% 0%, #dbe6f7, #f6f8fb 70%); background-color: var(--bg); color: var(--ink); font: 16px/1.6 "Noto Sans TC", "PingFang TC", system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; padding: 28px 16px 40px; }
+h1 { margin: 0; font-size: 26px; text-align: center; }
+.lead { margin: 6px 0 0; color: var(--ink-2); text-align: center; font-size: 16px; }
+.deck { position: relative; width: min(340px, 88vw); aspect-ratio: 3 / 4.2; margin: 28px 0 0; perspective: 1400px; }
+.card { position: absolute; inset: 0; transform-style: preserve-3d; transition: transform .8s cubic-bezier(.6, 0, .25, 1); cursor: pointer; }
+.card.flipped { transform: rotateY(180deg); }
+.face { position: absolute; inset: 0; border-radius: 26px; backface-visibility: hidden; -webkit-backface-visibility: hidden; box-shadow: 0 24px 50px -18px rgba(49, 46, 129, .45); display: flex; flex-direction: column; }
+.back { background: linear-gradient(150deg, #6366f1, #8b5cf6 55%, #ec4899); color: #fff; align-items: center; justify-content: center; text-align: center; padding: 24px; }
+.back .q { font: 900 88px/1 system-ui, sans-serif; opacity: .95; }
+.back p { margin: 16px 0 0; font-size: 18px; font-weight: 800; }
+.back small { margin-top: 6px; font-size: 14px; opacity: .85; }
+.front { background: #fff; transform: rotateY(180deg); padding: 26px 24px; }
+.front .letter { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 18px; background: var(--ink); color: #fff; font: 900 34px/1 system-ui, sans-serif; }
+.front .top { display: flex; align-items: flex-start; justify-content: space-between; }
+.front .art { width: 130px; height: 124px; margin: -6px -6px 0 0; }
+.front .art svg { width: 100%; height: 100%; animation: pop .6s cubic-bezier(.34, 1.56, .64, 1) .35s both; }
+@keyframes pop { from { scale: .3; opacity: 0; } to { scale: 1; opacity: 1; } }
+.front h2 { margin: 18px 0 0; font-size: 28px; line-height: 1.25; }
+.front .desc { margin: 10px 0 0; font-size: 17px; color: var(--ink-2); }
+.front .ex { margin: auto 0 0; padding: 14px 16px; border-radius: 14px; background: #eef2ff; font-size: 16px; font-weight: 700; }
+.front .ex small { display: block; margin-bottom: 4px; font-size: 13px; color: var(--violet); letter-spacing: .04em; }
+.shuffle .card { animation: wiggle .5s ease; }
+@keyframes wiggle { 0%, 100% { rotate: 0deg; } 25% { rotate: -4deg; } 75% { rotate: 4deg; } }
+.actions { display: flex; gap: 12px; margin-top: 26px; flex-wrap: wrap; justify-content: center; }
+button, .link { font: 800 17px/1 system-ui, sans-serif; padding: 14px 22px; min-height: 48px; border: 0; border-radius: 999px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+#draw { background: var(--ink); color: #fff; }
+.link { background: #fff; color: var(--blue); box-shadow: 0 6px 14px rgba(23, 39, 51, .1); }
+.hint { margin: 18px 0 0; max-width: 360px; text-align: center; font-size: 15px; color: var(--ink-3); }
+.hint b { color: var(--ink); }
+.used { margin: 16px 0 0; display: flex; gap: 8px; }
+.used button { width: 40px; height: 40px; border: 0; border-radius: 10px; display: grid; place-items: center; font: 800 16px/1 system-ui, sans-serif; background: #e2e8f0; color: #64748b; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.used button.on { background: #cbd5e1; color: var(--ink); }
+.used button.cur { background: var(--ink); color: #fff; }
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } .shuffle .card { animation: none; } }
+</style>
+</head>
+<body>
+  <h1>抽一張 AI 能力卡</h1>
+  <p class="lead">配上你們的 HMW，想想 AI 可以怎麼幫忙</p>
+
+  <div class="deck" id="deck">
+    <div class="card" id="card" role="button" tabindex="0" aria-label="點一下抽卡">
+      <div class="face back"><div class="q">?</div><p>點一下抽卡</p><small>六張能力卡，隨機一張</small></div>
+      <div class="face front" aria-live="polite">
+        <div class="top"><div class="letter" id="letter">A</div><div class="art" id="art"></div></div>
+        <h2 id="name">分析大量資料</h2>
+        <p class="desc" id="desc"></p>
+        <p class="ex"><small>例：早八睡過頭</small><span id="ex"></span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="used" id="used" role="group" aria-label="點字母直接看那張卡"></div>
+
+  <div class="actions">
+    <button type="button" id="draw">抽一張</button>
+    <a class="link" href="prompts.html#idea">請 AI 一起想 →</a>
+  </div>
+  <p class="hint"><b>先自己想 2 個點子</b>，再請 AI 一起想。<br>例子是早八，請用你們自己的 HMW 想。</p>
+
+<script>
+const ICONS = {"A": "<svg viewBox=\"0 0 130 124\" aria-hidden=\"true\"><defs><linearGradient id=\"gv\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c4b5fd\"/><stop offset=\"1\" stop-color=\"#7c3aed\"/></linearGradient><linearGradient id=\"gb\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#93c5fd\"/><stop offset=\"1\" stop-color=\"#2563eb\"/></linearGradient></defs><rect x=\"18\" y=\"70\" width=\"18\" height=\"40\" rx=\"5\" fill=\"url(#gb)\"/><rect x=\"44\" y=\"50\" width=\"18\" height=\"60\" rx=\"5\" fill=\"url(#gv)\"/><rect x=\"70\" y=\"30\" width=\"18\" height=\"80\" rx=\"5\" fill=\"url(#gb)\"/><circle cx=\"96\" cy=\"44\" r=\"20\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"8\"/><path d=\"M110 58l16 16\" stroke=\"#f59e0b\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>", "B": "<svg viewBox=\"0 0 130 124\" aria-hidden=\"true\"><defs><linearGradient id=\"gv\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c4b5fd\"/><stop offset=\"1\" stop-color=\"#7c3aed\"/></linearGradient><linearGradient id=\"gb\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#93c5fd\"/><stop offset=\"1\" stop-color=\"#2563eb\"/></linearGradient></defs><rect x=\"10\" y=\"18\" width=\"80\" height=\"48\" rx=\"22\" fill=\"url(#gb)\"/><path d=\"M28 66l-6 18 22-18z\" fill=\"#2563eb\"/><circle cx=\"34\" cy=\"42\" r=\"5\" fill=\"#fff\"/><circle cx=\"50\" cy=\"42\" r=\"5\" fill=\"#fff\"/><circle cx=\"66\" cy=\"42\" r=\"5\" fill=\"#fff\"/><rect x=\"52\" y=\"62\" width=\"76\" height=\"44\" rx=\"20\" fill=\"url(#gv)\"/><path d=\"M110 106l6 16-22-16z\" fill=\"#7c3aed\"/><path d=\"M68 84h44\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>", "C": "<svg viewBox=\"0 0 130 124\" aria-hidden=\"true\"><defs><linearGradient id=\"gv\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c4b5fd\"/><stop offset=\"1\" stop-color=\"#7c3aed\"/></linearGradient><linearGradient id=\"gb\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#93c5fd\"/><stop offset=\"1\" stop-color=\"#2563eb\"/></linearGradient></defs><circle cx=\"44\" cy=\"44\" r=\"18\" fill=\"#ffd9b8\"/><path d=\"M14 108a30 30 0 0 1 60 0z\" fill=\"url(#gb)\"/><path d=\"M96 20l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z\" fill=\"#fde047\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M90 92c-8-8-20 0-12 10l12 12 12-12c8-10-4-18-12-10z\" fill=\"#f472b6\"/></svg>", "D": "<svg viewBox=\"0 0 130 124\" aria-hidden=\"true\"><defs><linearGradient id=\"gv\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c4b5fd\"/><stop offset=\"1\" stop-color=\"#7c3aed\"/></linearGradient><linearGradient id=\"gb\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#93c5fd\"/><stop offset=\"1\" stop-color=\"#2563eb\"/></linearGradient></defs><rect x=\"20\" y=\"16\" width=\"70\" height=\"92\" rx=\"10\" fill=\"#fff\" stroke=\"#c4b5fd\" stroke-width=\"4\"/><rect x=\"30\" y=\"28\" width=\"50\" height=\"34\" rx=\"6\" fill=\"url(#gb)\"/><path d=\"M34 56l12-12 10 10 8-6 12 8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M32 76h44M32 88h30\" stroke=\"#cbd5e1\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M104 30l6 14 14 6-14 6-6 14-6-14-14-6 14-6z\" fill=\"#fde047\" stroke=\"#f59e0b\" stroke-width=\"2\"/></svg>", "E": "<svg viewBox=\"0 0 130 124\" aria-hidden=\"true\"><defs><linearGradient id=\"gv\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c4b5fd\"/><stop offset=\"1\" stop-color=\"#7c3aed\"/></linearGradient><linearGradient id=\"gb\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#93c5fd\"/><stop offset=\"1\" stop-color=\"#2563eb\"/></linearGradient></defs><circle cx=\"46\" cy=\"44\" r=\"20\" fill=\"#ffd9b8\"/><path d=\"M14 110a32 32 0 0 1 64 0z\" fill=\"url(#gv)\"/><rect x=\"28\" y=\"34\" width=\"36\" height=\"14\" rx=\"7\" fill=\"#1e1b4b\"/><circle cx=\"96\" cy=\"50\" r=\"14\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/><path d=\"M74 110a22 22 0 0 1 44 0\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/><path d=\"M66 70h14\" stroke=\"#7c3aed\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M76 64l6 6-6 6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>", "F": "<svg viewBox=\"0 0 130 124\" aria-hidden=\"true\"><defs><linearGradient id=\"gv\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c4b5fd\"/><stop offset=\"1\" stop-color=\"#7c3aed\"/></linearGradient><linearGradient id=\"gb\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#93c5fd\"/><stop offset=\"1\" stop-color=\"#2563eb\"/></linearGradient></defs><path d=\"M64 10l42 16v30c0 28-18 48-42 58-24-10-42-30-42-58V26z\" fill=\"url(#gb)\"/><path d=\"M64 26l28 11v20c0 19-12 33-28 40z\" fill=\"#fff\" opacity=\".25\"/><path d=\"M64 40v30\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"64\" cy=\"86\" r=\"6\" fill=\"#fff\"/><path d=\"M108 18l8-8M114 32h10M100 8V0\" stroke=\"#f59e0b\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"};
+const CARDS = [
+  ["A", "分析大量資料", "從一大堆文字、數字裡找出規律", "找出你最常睡過頭的是星期幾"],
+  ["B", "具脈絡的對話", "記得前面講過什麼，能一來一往地聊", "睡前陪你聊兩句，提醒該放下手機"],
+  ["C", "個人化推薦", "依每個人的習慣，給不一樣的建議", "依你的作息，推薦最適合的上床時間"],
+  ["D", "生成內容", "寫文字、畫圖、做簡報、寫程式", "生成一段專屬的起床音樂"],
+  ["E", "虛擬人物與合成資料", "扮演使用者、產生測試用的資料", "扮演室友，模擬叫你起床的對話"],
+  ["F", "避免安全風險", "提早發現異常，提醒可能的風險", "快遲到時，提早通知你出門"],
+];
+const card = document.getElementById("card"), deck = document.getElementById("deck"), btn = document.getElementById("draw"), used = document.getElementById("used");
+const $ = (id) => document.getElementById(id);
+used.innerHTML = CARDS.map((c, i) => `<button type="button" data-i="${i}" aria-label="看 ${c[0]} 卡：${c[1]}">${c[0]}</button>`).join("");
+let pool = [], last = -1;
+function pick() {
+  if (!pool.length) pool = CARDS.map((_, i) => i).filter((i) => i !== last).sort(() => Math.random() - 0.5);
+  return pool.shift();
+}
+function show(i) {
+  const [l, n, d, e] = CARDS[i];
+  $("letter").textContent = l; $("art").innerHTML = ICONS[l]; $("name").textContent = n; $("desc").textContent = d; $("ex").textContent = e;
+  [...used.children].forEach((b, k) => b.classList.toggle("cur", k === i));
+  used.children[i].classList.add("on");
+  last = i;
+}
+function draw(target) {
+  const i = Number.isInteger(target) ? target : pick();
+  if (card.classList.contains("flipped")) {
+    card.classList.remove("flipped");
+    setTimeout(() => { show(i); card.classList.add("flipped"); }, 450);
+  } else {
+    deck.classList.add("shuffle");
+    setTimeout(() => { deck.classList.remove("shuffle"); show(i); card.classList.add("flipped"); }, 450);
+  }
+  btn.textContent = "再抽一張";
+}
+btn.addEventListener("click", () => draw());
+card.addEventListener("click", () => draw());
+used.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; const i = Number(b.dataset.i); if (i === last && card.classList.contains("flipped")) return; pool = pool.filter((k) => k !== i); draw(i); });
+card.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); draw(); } });
+</script>
+</body>
+</html>

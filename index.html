@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>政大設計思考工作坊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="assets/deck.css?v=113">
+<link rel="stylesheet" href="assets/nccu.css?v=165">
+<style>.pace{display:none!important}</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+
+<main class="stage" id="stage">
+
+<section class="slide cover neon" data-bg="n" data-v="3" data-fx="1" data-section="open" data-title="封面">
+  <div class="cover-copy">
+    <p class="kicker r">2026.12.04 · 國立政治大學</p>
+    <h1 class="r">企業級<br>設計思考</h1>
+    <p class="power r">Observe・Reflect・Make，和 <em>AI</em> 一起走一圈</p>
+    <p class="by r">IBM Consulting<span>Experience Design</span></p>
+  </div>
+  <div class="cover-3d r" aria-hidden="true">
+    <canvas class="island" width="900" height="900"></canvas>
+    
+  </div>
+</section>
+
+<section data-at="13:10" class="slide speakers-s" data-section="open" data-title="講師介紹">
+  <i class="spk-blob b1" aria-hidden="true"></i><i class="spk-blob b2" aria-hidden="true"></i><i class="spk-blob b3" aria-hidden="true"></i>
+  <div class="spk-copy">
+    <p class="kicker r">Hello · 今天的講師</p>
+    <h2 class="r">今天陪大家<br>走一圈的是</h2>
+    <p class="spk-wave r">有問題隨時舉手，我們會到各組巡 👋</p>
+  </div>
+  <div class="spk2">
+    <figure class="spk s1 r"><img src="assets/img/speakers/luju.jpg" alt="Luju 的照片"><figcaption>Luju</figcaption></figure>
+    <figure class="spk s2 r"><img src="assets/img/speakers/erin.jpg" alt="Erin 的照片"><figcaption>Erin</figcaption></figure>
+  </div>
+</section>
+
+<section data-at="13:10" class="slide poll" data-section="open" data-title="加入互動" data-poll>
+  <div class="poll-copy">
+    <p class="kicker r">Warm-up · 暖場</p>
+    <h2 class="r">拿出手機，<br>掃描加入互動</h2>
+    <p class="lead r">先用它回答兩個問題</p>
+  </div>
+  <figure class="qr-card glass r"><div class="qr" data-qr></div><figcaption data-poll-host></figcaption></figure>
+</section>
+
+<section data-at="13:11" class="slide agenda-s agenda-list" data-section="open" data-title="議程">
+  <p class="kicker r">Agenda · 13:10–16:00</p>
+  <h2 class="r">今天的安排</h2>
+  <div class="ag-cols">
+    <ol class="ag-list r">
+      <li class="ag-h">先看例子</li>
+      <li><b>13:10</b><span>開場暖身</span><small>畫一個鬧鐘</small></li>
+      <li><b>13:20</b><span>設計思考的觀念與案例</span><small>MRI・武嶺・幸運鐵魚</small></li>
+      <li><b>13:37</b><span>怎麼訪談</span><small>剝洋蔥・問法</small></li>
+    </ol>
+    <ol class="ag-list r">
+      <li class="ag-h d">換你們動手</li>
+      <li><b>13:52</b><span>Observe 實作</span><small>三人互訪・同理心地圖</small></li>
+      <li class="ag-b"><b>14:20</b><span>休息 10 分鐘</span></li>
+      <li><b>14:30</b><span>Reflect 實作</span><small>5 Why・寫 HMW</small></li>
+      <li><b>15:03</b><span>Make 實作</span><small>AI 發想・故事版・跨組測試</small></li>
+      <li><b>15:42</b><span>6 組上台分享</span></li>
+      <li><b>15:57</b><span>收尾</span></li>
+    </ol>
+  </div>
+</section>
+
+<section data-at="13:12" class="slide intro-s rules5-s" data-section="open" data-title="工作坊準則">
+  <p class="kicker r">Ground rules · 開始之前</p>
+  <h2 class="r">今天的工作坊準則</h2>
+  <ol class="ibox" style="--n:5">
+    <li class="glass step"><i class="ru-ic"><svg viewBox="0 0 120 100" aria-hidden="true"><defs><linearGradient id="rg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#7c3aed"/></linearGradient><linearGradient id="rg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93c5fd"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><rect x="22" y="14" width="58" height="58" rx="4" fill="#fde047" transform="rotate(-6 51 43)"/><path d="M30 34h34M30 46h26" stroke="#a16207" stroke-width="5" stroke-linecap="round" transform="rotate(-6 51 43)"/><rect x="40" y="24" width="58" height="58" rx="4" fill="#86efac" transform="rotate(5 69 53)"/><path d="M50 46h30" stroke="#166534" stroke-width="5" stroke-linecap="round" transform="rotate(5 69 53)"/><g transform="rotate(38 96 30)"><rect x="90" y="4" width="12" height="44" rx="3" fill="url(#rg1)"/><path d="M90 48l6 12 6-12z" fill="#fcd34d"/><rect x="90" y="0" width="12" height="7" rx="2" fill="#f9a8d4"/></g></svg></i><em>1</em><h3>一張便利貼，<br>一個想法</h3><p>字寫大，<br>站遠也看得到</p></li>
+    <li class="glass step"><i class="ru-ic"><svg viewBox="0 0 120 100" aria-hidden="true"><defs><linearGradient id="rg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#7c3aed"/></linearGradient><linearGradient id="rg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93c5fd"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><rect x="6" y="14" width="62" height="40" rx="18" fill="url(#rg2)"/><path d="M20 54l-4 14 16-14z" fill="#2563eb"/><text x="37" y="41" text-anchor="middle" font-size="20" font-weight="900" fill="#fff">對！</text><rect x="52" y="44" width="62" height="40" rx="18" fill="url(#rg1)"/><path d="M100 84l4 12-16-12z" fill="#7c3aed"/><text x="83" y="71" text-anchor="middle" font-size="18" font-weight="900" fill="#fff">而且⋯</text><circle cx="62" cy="40" r="11" fill="#fde047"/><path d="M62 34v12M56 40h12" stroke="#a16207" stroke-width="4" stroke-linecap="round"/></svg></i><em>2</em><h3>先求多，<br>不批評</h3><p><span class="nw">用「對，而且⋯」</span><br>接住別人的想法</p></li>
+    <li class="glass step"><i class="ru-ic"><svg viewBox="0 0 120 100" aria-hidden="true"><defs><linearGradient id="rg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#7c3aed"/></linearGradient><linearGradient id="rg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93c5fd"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><g transform="translate(24 52)"><circle cx="0" cy="0" r="10" fill="#ffd9b8"/><path d="M-14 30a14 14 0 0 1 28 0z" fill="#22d3ee"/><path d="M-11 -6q11-14 22 0" fill="#4c3a7a"/></g><g transform="translate(60 46)"><circle cx="0" cy="0" r="10" fill="#ffd9b8"/><path d="M-14 30a14 14 0 0 1 28 0z" fill="#8b5cf6"/><path d="M-11 -6q11-14 22 0" fill="#1e1b4b"/></g><g transform="translate(96 52)"><circle cx="0" cy="0" r="10" fill="#ffd9b8"/><path d="M-14 30a14 14 0 0 1 28 0z" fill="#f472b6"/><path d="M-11 -6q11-14 22 0" fill="#7c2d12"/></g><rect x="72" y="6" width="30" height="20" rx="9" fill="#fff" stroke="#c4b5fd" stroke-width="2"/><circle cx="81" cy="16" r="2.5" fill="#7c3aed"/><circle cx="87" cy="16" r="2.5" fill="#7c3aed"/><circle cx="93" cy="16" r="2.5" fill="#7c3aed"/><rect x="14" y="10" width="24" height="18" rx="8" fill="#fff" stroke="#93c5fd" stroke-width="2"/><path d="M21 19h10" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/></svg></i><em>3</em><h3>每個人<br>都發言</h3><p>沒有標準答案，<br>每個人的經驗都算數</p></li>
+    <li class="glass step"><i class="ru-ic"><svg viewBox="0 0 120 100" aria-hidden="true"><defs><linearGradient id="rg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#7c3aed"/></linearGradient><linearGradient id="rg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93c5fd"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><rect x="53" y="4" width="14" height="10" rx="3" fill="#7c3aed"/><path d="M86 22l8-8" stroke="#7c3aed" stroke-width="6" stroke-linecap="round"/><circle cx="60" cy="56" r="38" fill="url(#rg2)"/><circle cx="60" cy="56" r="29" fill="#fff"/><path d="M60 56V36" stroke="#1e1b4b" stroke-width="5" stroke-linecap="round" class="r-hand"/><path d="M60 56l13 8" stroke="#f472b6" stroke-width="4" stroke-linecap="round"/><circle cx="60" cy="56" r="4" fill="#1e1b4b"/><path d="M60 28v5M88 56h-5M60 84v-5M32 56h5" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/></svg></i><em>4</em><h3>跟著<br>計時器走</h3><p>時間到就往下，<br>沒做完也沒關係</p></li>
+    <li class="glass step"><i class="ru-ic"><svg viewBox="0 0 120 100" aria-hidden="true"><defs><linearGradient id="rg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#7c3aed"/></linearGradient><linearGradient id="rg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93c5fd"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><rect x="14" y="10" width="44" height="80" rx="10" fill="#1e293b"/><rect x="19" y="18" width="34" height="62" rx="5" fill="url(#rg2)"/><path d="M36 34l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#fde047"/><path d="M52 58l2 4 4 2-4 2-2 4-2-4-4-2 4-2z" fill="#fff"/><path d="M66 50h10" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 6"/><path d="M84 32c-8 0-12 6-11 12-5 2-6 10-1 13-1 7 6 11 12 8 4 5 13 4 15-2 6 0 9-7 6-12 4-5 0-12-6-12-2-6-9-9-15-7z" fill="url(#rg1)"/><path d="M90 40c-4 2-4 8 0 10M98 48c-3 3-1 8 3 9" stroke="#ede9fe" stroke-width="3" fill="none" stroke-linecap="round"/></svg></i><em>5</em><h3>AI 給選項，<br>判斷是你的</h3><p>手機、筆電用在<br><span class="nw">掃碼和 AI 練習</span></p></li>
+  </ol>
+</section>
+
+<section data-at="13:13" class="slide task" data-section="open" data-title="暖身一：設計一個鬧鐘">
+  <div class="task-copy">
+    <p class="kicker r">Warm-up 1 · 拿出便利貼</p>
+    <h2 class="r">請設計<br>一個鬧鐘</h2>
+    <p class="lead r">畫在一張便利貼上，不用畫得好看</p>
+  </div>
+  <div class="timer r" data-timer="120" data-label="畫一個鬧鐘"></div>
+</section>
+
+<section data-at="13:15" class="slide bleed scene" data-section="open" data-scene="clock" data-title="大部分人畫的鬧鐘">
+  <div class="scene-bg" aria-hidden="true"></div>
+  <canvas class="scene3d" width="1552" height="852" aria-hidden="true"></canvas>
+  <div class="caption glass r"><p class="kicker">你畫的是不是這些？</p><h3>大部分人都在畫「鬧鐘」這個物品</h3></div>
+</section>
+
+<section data-at="13:15" class="slide task" data-section="open" data-title="暖身二：幸福的喚醒方式">
+  <div class="task-copy">
+    <p class="kicker r">Warm-up 2 · 換個題目</p>
+    <h2 class="r">請設計一個<br><span class="nw"><em>幸福的</em>喚醒方式</span></h2>
+    <p class="lead r">再拿一張便利貼，想想你最想怎麼被叫醒</p>
+  </div>
+  <div class="timer r" data-timer="120" data-label="幸福的喚醒方式"></div>
+</section>
+
+<section data-at="13:17" class="slide bleed scene" data-section="open" data-scene="wake4" data-title="幸福的喚醒方式">
+  <div class="scene-bg four" aria-hidden="true"><i><span>咖啡香</span></i><i><span>陽光</span></i><i><span>家人</span></i><i><span>寵物</span></i></div>
+  <canvas class="scene3d" width="1552" height="852" aria-hidden="true"></canvas>
+  <div class="caption glass r"><p class="kicker">這次大家畫了什麼？</p><h3>咖啡香、陽光、家人、寵物⋯⋯<br>已經不是鬧鐘了</h3></div>
+</section>
+
+<section data-at="13:19" class="slide compare" data-section="open" data-title="產品導向 vs 使用者為中心">
+  <h2 class="r">同一件事，換一個問法</h2>
+  <div class="vs">
+    <div class="card glass r"><p class="tag">A · Product-driven</p><h3>設計一個鬧鐘</h3><p>以「產品」為起點，<br>答案大多長得差不多</p></div>
+    <div class="arrow r" aria-hidden="true">→</div>
+    <div class="card glass hl step"><p class="tag">B · User-centered</p><h3>設計一個幸福的<br>喚醒方式</h3><p>以「使用者」為起點，<br>解法一下子變多了</p></div>
+  </div>
+</section>
+
+<section data-scene="dtpath" data-at="13:20" class="slide chap" data-section="dt" data-title="章節：Design Thinking 以人為本的企業級設計思考">
+  <div class="chap-3d r"><canvas class="scene3d" width="900" height="760" aria-hidden="true"></canvas></div>
+  <div class="chap-copy">
+    <p class="chap-k r"><b>01</b>Design Thinking</p>
+    <h2 class="r">從人出發，<br>才找得到對的問題</h2>
+    <p class="lead r">以人為本的企業級設計思考</p>
+  </div>
+</section>
+
+<section data-at="13:21" class="slide postits" data-section="dt" data-title="設計思考是什麼？">
+  <h2 class="r">設計思考是：</h2>
+  <p class="q step">一張便利貼？</p>
+  <p class="q2 step">還是，一大堆便利貼？</p>
+  <div class="notes-cloud" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i><i style="--k:6"></i><i style="--k:7"></i><i style="--k:8"></i><i style="--k:9"></i><i style="--k:10"></i><i style="--k:11"></i></div>
+  <ol class="two"><li class="step ans"><b>答案</b>以使用者為中心，思考解決方案</li></ol>
+</section>
+
+<section data-at="13:21" class="slide quote" data-section="dt" data-title="Tim Brown 的定義">
+  <p class="mark r">“</p>
+  <blockquote class="r">設計思考是一個以人為本的創新方法，<br>整合<em>人的需求</em>、<em>科技的可能性</em>，<br>以及<em>商業成功</em>的需求。</blockquote>
+  <p class="cite r">Tim Brown · IDEO</p>
+  <img class="portrait r" src="assets/img/tim-brown.png" alt="IDEO 執行長 Tim Brown">
+</section>
+
+<section data-at="13:22" class="slide venn" data-section="dt" data-title="三個圈">
+  <h2 class="r">從「人」開始，在交集找答案</h2>
+  <div class="circles r">
+    <div class="c human"><b>用戶需求</b><span>Desirability</span><em>Start here</em></div>
+    <div class="c biz step"><b>商業價值</b><span>Viability</span></div>
+    <div class="c tech step"><b>科技可行性</b><span>Feasibility</span></div>
+    <div class="overlap step" aria-hidden="true"><i><i><i></i></i></i></div>
+    <svg class="pointer" viewBox="0 0 760 600" aria-hidden="true"><path d="M392 318 C 470 250, 540 170, 640 140"/><circle cx="392" cy="318" r="7"/></svg>
+    <div class="sweet"><small>三者的交集 · Sweet spot</small>好的解法</div>
+  </div>
+</section>
+
+<section data-at="13:24" class="slide statement case-intro" data-section="dt" data-title="過場：真實案例">
+  <img class="bg" src="assets/img/mri/machine-full.png" alt="" aria-hidden="true">
+  <p class="kicker r">Real case · 真實案例</p>
+  <h2 class="big r">一台讓孩子<br>害怕的機器</h2>
+  <p class="lead r">設計它的人，原本很得意自己的作品</p>
+</section>
+
+<section data-at="13:24" class="slide photo-full" data-section="dt" data-title="MRI 1：孩子看到的機器">
+  <img class="bg" src="assets/img/mri/machine-full.png" alt="醫院裡的 MRI 磁振造影機器">
+  <div class="sticky y r"><h2>這是孩子<br>躺上去前看到的</h2><p>又大、又吵，要躺在裡面很久不能動</p></div>
+</section>
+
+<section data-at="13:25" class="slide photo-side" data-section="dt" data-title="MRI 2：孩子一走進去就哭了">
+  <figure class="polaroid r"><img src="assets/img/mri/kid-scared.png" alt="小女孩用雙手摀住眼睛"><figcaption>“We’ve talked about this. You can be brave.”</figcaption></figure>
+  <div>
+    <p class="kicker r">Case · MRI 檢查室</p>
+    <h2 class="r">孩子一走進去<br>就哭了</h2>
+    <p class="stat glass step"><b class="warn">80%</b><small>需要打鎮靜劑，才能完成檢查</small></p>
+  </div>
+</section>
+
+<section data-at="13:25" class="slide statement ask-s" data-section="dt" data-title="MRI 2.5：如果你是設計師">
+  <p class="kicker r">先想 10 秒</p>
+  <h2 class="big r">如果你是設計師，<br>你會怎麼改這台機器？</h2>
+  <p class="lead r">跟隔壁說說看</p>
+</section>
+
+<section data-at="13:27" class="slide reframe" data-section="dt" data-title="MRI 3：換一個問題">
+  <p class="kicker r"><span class="k1">一開始，大家想的是</span><span class="k2">設計師換了一個問題</span></p>
+  <div class="q-old"><p class="r">怎麼讓機器更好？</p></div>
+  <div class="q-new step"><div class="sticky g"><h2>怎麼讓孩子<br>不害怕？</h2></div></div>
+  <figure class="designer"><img src="assets/img/mri/doug-dietz-cut.png" alt="Doug Dietz 的黑白去背人像"><figcaption><b>Doug Dietz</b>GE 醫療的 MRI 設計師</figcaption></figure>
+</section>
+
+<section data-at="13:28" class="slide kid-s" data-section="dt" data-title="MRI 3.5：先去看孩子怎麼玩">
+  <p class="kicker r">設計師沒有先改機器</p>
+  <h2 class="r">他先去看孩子怎麼玩</h2>
+  <div class="kid-pair">
+    <figure class="glass step"><img src="assets/img/mri/kid-imagine.jpg" alt="小女孩把紙箱戴在頭上當太空頭盔"><figcaption><em>發現</em><h3>孩子很會幻想</h3><p>一個紙箱，就能變成太空頭盔</p></figcaption></figure>
+    <p class="kid-arrow step" aria-hidden="true">→</p>
+    <figure class="glass step hl"><img src="assets/img/mri/disney.jpg" alt="迪士尼樂園城堡前的卡通人物"><figcaption><em>聯想</em><h3>像去迪士尼？</h3><p>如果檢查不是看病，而是一趟冒險呢？</p></figcaption></figure>
+  </div>
+</section>
+
+<section data-at="13:29" class="slide photo-full" data-section="dt" data-title="MRI 4：海盜船檢查室">
+  <img class="bg" src="assets/img/mri/pirate-room.png" alt="被布置成海盜船的 MRI 檢查室，孩子戴著海盜帽">
+  <div class="sticky b r"><h2>機器沒有變，<br>故事變了</h2><p>檢查室變成海盜船，<br>躺著不動是「躲避海盜」的任務</p></div>
+</section>
+
+<section data-at="13:30" class="slide photo-side" data-section="dt" data-title="MRI 5：明天還能再來嗎">
+  <figure class="polaroid r2 r"><img src="assets/img/mri/kid-happy.png" alt="小女孩好奇地抬頭看" style="object-position:center 30%"><figcaption>“Can we come back tomorrow?”</figcaption></figure>
+  <div>
+    <p class="kicker r">結果</p>
+    <h2 class="r">孩子問：<br>明天還能<br>再來嗎？</h2>
+    <p class="stat glass step"><b class="ok">&lt;25%</b><small>需要打鎮靜劑（原本 80%）</small></p>
+  </div>
+</section>
+
+<section data-at="13:30" class="slide take" data-section="dt" data-title="MRI 6：先聽孩子的感受">
+  <p class="kicker r">Takeaway</p>
+  <h2 class="r">機器沒變，<br>因為先聽了<mark>孩子的感受</mark></h2>
+  <p class="lead r">這就是以人為本：先理解人，再決定要解什麼問題</p>
+</section>
+
+<section data-at="13:31" class="slide bleed" data-section="dt" data-title="武嶺：太暗找不到停車場">
+  <img src="assets/img/wuling-stars.jpg" alt="武嶺停車場上方的銀河星空">
+  <div class="caption top glass r"><p class="kicker">民眾反應</p><h3>「停車場入口太暗，找不到停車場」</h3><p class="step">如果你是公路局局長，你會怎麼做？</p></div>
+</section>
+
+<section data-at="13:32" class="slide bleed" data-section="dt" data-title="武嶺：裝了路燈之後">
+  <img src="assets/img/wuling-lights.jpg" alt="停車場裝上路燈後，星空變得黯淡">
+  <div class="caption top glass r"><p class="kicker">局長：「太暗？那我給你一盞路燈！」</p><h3 class="step">結果：天文迷抗議光害，銀河都看不見了</h3><p class="step">路燈裝上沒多久就被拆除（2016 年）</p></div>
+</section>
+
+<section data-at="13:32" class="slide bleed" data-section="dt" data-title="武嶺 3：他們半夜來做什麼？">
+  <img src="assets/img/wuling-stars.jpg" alt="武嶺停車場上方的銀河星空">
+  <div class="caption top glass r"><p class="kicker">先停一下</p><h3>民眾半夜開車上武嶺，是想做什麼？</h3><p class="step">跟隔壁討論 30 秒</p></div>
+</section>
+
+<section data-at="13:33" class="slide wuling" data-section="dt" data-title="武嶺：深層需求">
+  <h2 class="r">民眾半夜來武嶺停車，想做什麼？</h2>
+  <div class="ladder2">
+    <div class="lv r"><span class="tag">具體問題</span><b>路口太暗</b></div>
+    <div class="lv deep step"><span class="tag">深層需求</span><b>停好車，看滿天星海</b></div>
+    <div class="lv step"><span class="tag">具體解方</span><b>保護星空，改用反光條</b></div>
+  </div>
+  <img class="news step" src="assets/img/news-dark-sky.jpg" alt="合歡山暗空觀星獲國際認證的新聞">
+</section>
+
+<section data-at="13:34" class="slide linear" data-section="dt" data-title="先定義問題">
+  <h2 class="r">「問題 → 解法」太快了</h2>
+  <p class="lead r">直線式的思考，容易錯過問題背後真正的需求</p>
+  <div class="lanes">
+    <div class="lane straight r">
+      <p class="lane-tag">直線思考</p>
+      <div class="track"><span class="box">問題</span><span class="line"></span><span class="box">解法</span></div>
+      <p class="lane-note">一條路走到底</p>
+    </div>
+    <div class="lane tree step">
+      <p class="lane-tag">先定義問題</p>
+      <div class="tree-map">
+        <svg viewBox="0 0 760 460" aria-hidden="true"><path class="stem" pathLength="1" d="M138 230 L190 230"/><path pathLength="1" style="--d:0.00s" d="M410 230 C 490 230, 480 50, 560 50"/><path pathLength="1" style="--d:0.12s" d="M410 230 C 490 230, 480 140, 560 140"/><path pathLength="1" style="--d:0.24s" d="M410 230 C 490 230, 480 230, 560 230"/><path pathLength="1" style="--d:0.36s" d="M410 230 C 490 230, 480 320, 560 320"/><path pathLength="1" style="--d:0.48s" d="M410 230 C 490 230, 480 410, 560 410"/></svg>
+        <span class="box start">問題</span>
+        <span class="box hl hub">定義問題</span>
+        <span class="box ghost node" style="top:50px;--d:0.35s">解法 A</span><span class="box ghost node" style="top:140px;--d:0.47s">解法 B</span><span class="box ghost node" style="top:230px;--d:0.59s">解法 C</span><span class="box ghost node" style="top:320px;--d:0.71s">解法 D</span><span class="box ghost node" style="top:410px;--d:0.83s">解法 E</span>
+      </div>
+      <p class="lane-note">問題想清楚，路就變多</p>
+    </div>
+  </div>
+</section>
+
+<section data-at="13:35" class="slide loop-map" data-section="dt" data-title="The Loop：無限符號的意義">
+  <p class="kicker r">Enterprise Design Thinking · The Loop</p>
+  <h2 class="r">觀察、反思、做出來，一直轉下去</h2>
+  <ol class="loopmap">
+    <li class="sticky y r"><b>Observe</b><span>走進使用者的<br>真實世界</span><p>訪談、同理心地圖，<br>聽真實的聲音</p><em>Part 1・13:30</em></li>
+    <li class="sticky g r"><b>Reflect</b><span>團隊一起整理，<br>對齊要解的問題</span><p>5 Why 找到根本原因，寫成 How Might We</p><em>Part 2・14:20</em></li>
+    <li class="sticky b r"><b>Make</b><span>把想法做成<br>看得到的東西</span><p>用 AI 發想、畫故事版、<br>找別組測試</p><em>Part 3・15:00</em></li>
+  </ol>
+  <div class="loop-inf">
+    <div class="inf-svg r"></div>
+    <div class="inf-l o r"><b>Observe</b><span>走進使用者的<br>真實世界</span></div>
+    <div class="inf-l f r"><b>Reflect</b><span>團隊一起整理，<br>對齊要解的問題</span></div>
+    <div class="inf-l m r"><b>Make</b><span>把想法做成<br>看得到的東西</span></div>
+  </div>
+  <p class="loop-break r">做完不是結束，<b>帶著做出來的東西，再回去找使用者</b></p>
+</section>
+
+<section data-at="13:36" class="slide plan-s" data-section="dt" data-title="今天怎麼練">
+  <p class="kicker r">Today · 13:52–16:00</p>
+  <h2 class="r">今天怎麼練：先看例子，下半場一路做</h2>
+  <ol class="plan3">
+    <li class="glass r o"><em>實作 13:52–14:20</em><h3>Observe</h3><ol class="do"><li>三人一組互訪</li><li>貼成同理心地圖</li></ol><p class="out">產出：同理心地圖</p></li>
+    <li class="glass r f"><em>實作 14:30–15:03</em><h3>Reflect</h3><ol class="do"><li>連問 5 次 Why</li><li>寫「我們可以如何⋯」</li><li>請 AI 檢查、投票</li></ol><p class="out">產出：要解決的痛點</p></li>
+    <li class="glass r m"><em>實作 15:03–15:42</em><h3>Make</h3><ol class="do"><li>用 AI 能力卡發想</li><li>用 AI 畫四格漫畫故事版</li><li>跨組測試</li></ol><p class="out">產出：故事版</p></li>
+  </ol>
+</section>
+
+<section data-group="obs-talk" data-scene="observe" data-at="13:37" class="slide chap" data-section="observe" data-title="章節：Observe 觀察使用者需求">
+  <div class="chap-3d r"><canvas class="scene3d" width="900" height="760" aria-hidden="true"></canvas></div>
+  <div class="chap-copy">
+    <p class="chap-k r"><b>02</b>Observe</p>
+    <h2 class="r">先聽，<br>不急著想解法</h2>
+    <p class="lead r">觀察使用者需求</p>
+  </div>
+</section>
+
+<section data-group="obs-talk" data-at="13:37" class="slide story-s half" data-section="observe" data-title="案例：吊飾 1">
+  <figure class="story-img glass r crop-l"><img src="assets/img/cases/crib.jpg" alt="爸媽從床邊看嬰兒床吊飾，說好可愛"></figure>
+  <div class="story-copy">
+    <p class="kicker r">Observe · 換個角度看</p>
+    <h2 class="r">爸媽從旁邊看：<br>好可愛！</h2>
+    <p class="ask step"><small>問台下</small>寶寶躺在床上往上看，會看到什麼？</p>
+  </div>
+</section>
+
+<section data-group="obs-talk" data-at="13:38" class="slide story-s half" data-section="observe" data-title="案例：吊飾 2">
+  <figure class="story-img glass r crop-r"><img src="assets/img/cases/crib.jpg" alt="從床上往上看，吊飾的動物只看到屁股"></figure>
+  <div class="story-copy">
+    <p class="kicker r">寶寶躺著往上看</p>
+    <h2 class="r">只看到<br>一排屁股</h2>
+    <p class="lead r">買的人是爸媽，用的人是寶寶。<br>你看到的，不是使用者看到的</p>
+  </div>
+</section>
+
+<section data-group="obs-talk" data-scene="chair" data-at="13:39" class="slide think-s chair-s" data-section="observe" data-title="換你想：用法跟設計不一樣">
+  <canvas class="scene3d" width="900" height="900" aria-hidden="true"></canvas>
+  <div class="wd-copy">
+    <p class="kicker r">換你猜 · 快速活動・3 分鐘</p>
+    <h2 class="r">你猜得到<br>他拿來做什麼嗎？</h2>
+    <ol class="guess3">
+      <li class="r"><b>1</b>寫下物件和用途（1 分）<small>一張便利貼：正面寫一樣東西，背面寫你真正的用法</small></li>
+      <li class="r"><b>2</b>兩兩一組，互相分享（2 分）<small>先給對方看正面猜用法，再翻面揭曉</small></li>
+    </ol>
+    <div class="timer guess-timer r" data-timer="180" data-label="換你猜"></div>
+  </div>
+</section>
+
+<section data-group="obs-talk" data-at="13:42" class="slide statement notyou-s" data-section="observe" data-title="使用者 ≠ 你">
+  <p class="kicker r">Observe · 剛剛猜不到吧？</p>
+  <h2 class="big r">你的使用者 ≠ 你</h2>
+  <ul class="notyou r"><li>你自己</li><li>你的家人</li><li>你的朋友</li><li>你的老師</li><li>你的老闆</li></ul>
+  <p class="lead r">你也可能是使用者之一，但你的經驗代表不了所有人</p>
+  <p class="guess-end step">所以要去<b>訪談</b>，問真正的使用者</p>
+</section>
+
+<section data-group="obs-talk" data-at="13:43" class="slide qq-s" data-section="observe" data-title="量化 vs 質化">
+  <p class="kicker r">User Research · 了解使用者的兩種方法</p>
+  <h2 class="r">量化研究 vs 質化研究</h2>
+  <div class="qq">
+    <div class="glass r"><h3 class="qq-h">量化研究 <small>Quantitative</small></h3><svg class="qq-viz" viewBox="0 0 420 210" aria-hidden="true"><circle cx="14" cy="15.5" r="3.224" fill="#94a3b8"/><path d="M8.8 26.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="31" cy="15.5" r="3.224" fill="#94a3b8"/><path d="M25.8 26.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="48" cy="15.5" r="3.224" fill="#94a3b8"/><path d="M42.8 26.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="65" cy="15.5" r="3.224" fill="#94a3b8"/><path d="M59.8 26.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="82" cy="15.5" r="3.224" fill="#94a3b8"/><path d="M76.8 26.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="99" cy="15.5" r="3.224" fill="#94a3b8"/><path d="M93.8 26.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="116" cy="15.5" r="3.224" fill="#94a3b8"/><path d="M110.8 26.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="133" cy="15.5" r="3.224" fill="#94a3b8"/><path d="M127.8 26.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="150" cy="15.5" r="3.224" fill="#94a3b8"/><path d="M144.8 26.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="167" cy="15.5" r="3.224" fill="#94a3b8"/><path d="M161.8 26.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="14" cy="32.5" r="3.224" fill="#94a3b8"/><path d="M8.8 43.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="31" cy="32.5" r="3.224" fill="#94a3b8"/><path d="M25.8 43.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="48" cy="32.5" r="3.224" fill="#94a3b8"/><path d="M42.8 43.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="65" cy="32.5" r="3.224" fill="#94a3b8"/><path d="M59.8 43.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="82" cy="32.5" r="3.224" fill="#94a3b8"/><path d="M76.8 43.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="99" cy="32.5" r="3.224" fill="#94a3b8"/><path d="M93.8 43.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="116" cy="32.5" r="3.224" fill="#94a3b8"/><path d="M110.8 43.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="133" cy="32.5" r="3.224" fill="#94a3b8"/><path d="M127.8 43.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="150" cy="32.5" r="3.224" fill="#94a3b8"/><path d="M144.8 43.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="167" cy="32.5" r="3.224" fill="#94a3b8"/><path d="M161.8 43.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="14" cy="49.5" r="3.224" fill="#94a3b8"/><path d="M8.8 60.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="31" cy="49.5" r="3.224" fill="#94a3b8"/><path d="M25.8 60.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="48" cy="49.5" r="3.224" fill="#94a3b8"/><path d="M42.8 60.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="65" cy="49.5" r="3.224" fill="#94a3b8"/><path d="M59.8 60.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="82" cy="49.5" r="3.224" fill="#94a3b8"/><path d="M76.8 60.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="99" cy="49.5" r="3.224" fill="#94a3b8"/><path d="M93.8 60.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="116" cy="49.5" r="3.224" fill="#94a3b8"/><path d="M110.8 60.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="133" cy="49.5" r="3.224" fill="#94a3b8"/><path d="M127.8 60.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="150" cy="49.5" r="3.224" fill="#94a3b8"/><path d="M144.8 60.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="167" cy="49.5" r="3.224" fill="#94a3b8"/><path d="M161.8 60.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="14" cy="66.5" r="3.224" fill="#94a3b8"/><path d="M8.8 77.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="31" cy="66.5" r="3.224" fill="#94a3b8"/><path d="M25.8 77.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="48" cy="66.5" r="3.224" fill="#94a3b8"/><path d="M42.8 77.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="65" cy="66.5" r="3.224" fill="#94a3b8"/><path d="M59.8 77.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="82" cy="66.5" r="3.224" fill="#94a3b8"/><path d="M76.8 77.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="99" cy="66.5" r="3.224" fill="#94a3b8"/><path d="M93.8 77.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="116" cy="66.5" r="3.224" fill="#94a3b8"/><path d="M110.8 77.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="133" cy="66.5" r="3.224" fill="#94a3b8"/><path d="M127.8 77.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="150" cy="66.5" r="3.224" fill="#94a3b8"/><path d="M144.8 77.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="167" cy="66.5" r="3.224" fill="#94a3b8"/><path d="M161.8 77.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="14" cy="83.5" r="3.224" fill="#94a3b8"/><path d="M8.8 94.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="31" cy="83.5" r="3.224" fill="#94a3b8"/><path d="M25.8 94.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="48" cy="83.5" r="3.224" fill="#94a3b8"/><path d="M42.8 94.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="65" cy="83.5" r="3.224" fill="#94a3b8"/><path d="M59.8 94.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="82" cy="83.5" r="3.224" fill="#94a3b8"/><path d="M76.8 94.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="99" cy="83.5" r="3.224" fill="#94a3b8"/><path d="M93.8 94.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="116" cy="83.5" r="3.224" fill="#94a3b8"/><path d="M110.8 94.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="133" cy="83.5" r="3.224" fill="#94a3b8"/><path d="M127.8 94.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="150" cy="83.5" r="3.224" fill="#94a3b8"/><path d="M144.8 94.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="167" cy="83.5" r="3.224" fill="#94a3b8"/><path d="M161.8 94.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="14" cy="100.5" r="3.224" fill="#94a3b8"/><path d="M8.8 111.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="31" cy="100.5" r="3.224" fill="#94a3b8"/><path d="M25.8 111.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="48" cy="100.5" r="3.224" fill="#94a3b8"/><path d="M42.8 111.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="65" cy="100.5" r="3.224" fill="#94a3b8"/><path d="M59.8 111.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="82" cy="100.5" r="3.224" fill="#94a3b8"/><path d="M76.8 111.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="99" cy="100.5" r="3.224" fill="#94a3b8"/><path d="M93.8 111.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="116" cy="100.5" r="3.224" fill="#94a3b8"/><path d="M110.8 111.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="133" cy="100.5" r="3.224" fill="#94a3b8"/><path d="M127.8 111.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="150" cy="100.5" r="3.224" fill="#94a3b8"/><path d="M144.8 111.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="167" cy="100.5" r="3.224" fill="#94a3b8"/><path d="M161.8 111.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="14" cy="117.5" r="3.224" fill="#94a3b8"/><path d="M8.8 128.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="31" cy="117.5" r="3.224" fill="#94a3b8"/><path d="M25.8 128.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="48" cy="117.5" r="3.224" fill="#94a3b8"/><path d="M42.8 128.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="65" cy="117.5" r="3.224" fill="#94a3b8"/><path d="M59.8 128.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="82" cy="117.5" r="3.224" fill="#94a3b8"/><path d="M76.8 128.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="99" cy="117.5" r="3.224" fill="#94a3b8"/><path d="M93.8 128.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="116" cy="117.5" r="3.224" fill="#94a3b8"/><path d="M110.8 128.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="133" cy="117.5" r="3.224" fill="#94a3b8"/><path d="M127.8 128.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="150" cy="117.5" r="3.224" fill="#94a3b8"/><path d="M144.8 128.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="167" cy="117.5" r="3.224" fill="#94a3b8"/><path d="M161.8 128.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="14" cy="134.5" r="3.224" fill="#94a3b8"/><path d="M8.8 145.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="31" cy="134.5" r="3.224" fill="#94a3b8"/><path d="M25.8 145.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="48" cy="134.5" r="3.224" fill="#94a3b8"/><path d="M42.8 145.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="65" cy="134.5" r="3.224" fill="#94a3b8"/><path d="M59.8 145.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="82" cy="134.5" r="3.224" fill="#94a3b8"/><path d="M76.8 145.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="99" cy="134.5" r="3.224" fill="#94a3b8"/><path d="M93.8 145.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="116" cy="134.5" r="3.224" fill="#94a3b8"/><path d="M110.8 145.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="133" cy="134.5" r="3.224" fill="#94a3b8"/><path d="M127.8 145.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="150" cy="134.5" r="3.224" fill="#94a3b8"/><path d="M144.8 145.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="167" cy="134.5" r="3.224" fill="#94a3b8"/><path d="M161.8 145.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="14" cy="151.5" r="3.224" fill="#94a3b8"/><path d="M8.8 162.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="31" cy="151.5" r="3.224" fill="#94a3b8"/><path d="M25.8 162.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="48" cy="151.5" r="3.224" fill="#94a3b8"/><path d="M42.8 162.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="65" cy="151.5" r="3.224" fill="#94a3b8"/><path d="M59.8 162.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="82" cy="151.5" r="3.224" fill="#94a3b8"/><path d="M76.8 162.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="99" cy="151.5" r="3.224" fill="#94a3b8"/><path d="M93.8 162.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="116" cy="151.5" r="3.224" fill="#94a3b8"/><path d="M110.8 162.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="133" cy="151.5" r="3.224" fill="#94a3b8"/><path d="M127.8 162.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="150" cy="151.5" r="3.224" fill="#94a3b8"/><path d="M144.8 162.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="167" cy="151.5" r="3.224" fill="#94a3b8"/><path d="M161.8 162.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="14" cy="168.5" r="3.224" fill="#94a3b8"/><path d="M8.8 179.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="31" cy="168.5" r="3.224" fill="#94a3b8"/><path d="M25.8 179.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="48" cy="168.5" r="3.224" fill="#94a3b8"/><path d="M42.8 179.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="65" cy="168.5" r="3.224" fill="#94a3b8"/><path d="M59.8 179.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="82" cy="168.5" r="3.224" fill="#94a3b8"/><path d="M76.8 179.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="99" cy="168.5" r="3.224" fill="#94a3b8"/><path d="M93.8 179.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="116" cy="168.5" r="3.224" fill="#94a3b8"/><path d="M110.8 179.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="133" cy="168.5" r="3.224" fill="#94a3b8"/><path d="M127.8 179.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="150" cy="168.5" r="3.224" fill="#94a3b8"/><path d="M144.8 179.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><circle cx="167" cy="168.5" r="3.224" fill="#94a3b8"/><path d="M161.8 179.68a5.2 5.2 0 0 1 10.4 0z" fill="#94a3b8"/><rect x="262" y="58" width="22" height="22" rx="6" fill="#172733"/><rect x="292" y="58" width="22" height="22" rx="6" fill="#172733"/><rect x="322" y="58" width="22" height="22" rx="6" fill="#172733"/><rect x="352" y="58" width="22" height="22" rx="6" fill="#172733"/><rect x="382" y="58" width="22" height="22" rx="6" fill="#172733"/><rect x="262" y="92" width="22" height="22" rx="6" fill="#172733"/><rect x="292" y="92" width="22" height="22" rx="6" fill="#172733"/><rect x="322" y="92" width="22" height="22" rx="6" fill="#172733"/><rect x="352" y="92" width="22" height="22" rx="6" fill="#172733"/><rect x="382" y="92" width="22" height="22" rx="6" fill="#172733"/><path d="M196 92h44m-10-10l10 10-10 10" stroke="#64748b" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="90" y="200" text-anchor="middle">100 人</text><text x="335" y="200" text-anchor="middle">10 件事</text></svg><p class="big">問很多人，回答「<b>有多少</b>」</p><ul class="qq-tags quant"><li>問卷</li><li>數據分析</li><li>A/B 測試<small>比較兩個版本</small></li></ul><p class="warn">看得到發生了什麼，卻不知道為什麼</p></div>
+    <div class="glass step hl"><h3 class="qq-h">質化研究 <small>Qualitative</small></h3><svg class="qq-viz" viewBox="0 0 420 210" aria-hidden="true"><circle cx="30" cy="48.25" r="6.82" fill="#2563eb"/><path d="M19 71.9a11 11 0 0 1 22 0z" fill="#2563eb"/><circle cx="64" cy="48.25" r="6.82" fill="#2563eb"/><path d="M53 71.9a11 11 0 0 1 22 0z" fill="#2563eb"/><circle cx="98" cy="48.25" r="6.82" fill="#2563eb"/><path d="M87 71.9a11 11 0 0 1 22 0z" fill="#2563eb"/><circle cx="132" cy="48.25" r="6.82" fill="#2563eb"/><path d="M121 71.9a11 11 0 0 1 22 0z" fill="#2563eb"/><circle cx="166" cy="48.25" r="6.82" fill="#2563eb"/><path d="M155 71.9a11 11 0 0 1 22 0z" fill="#2563eb"/><circle cx="30" cy="100.25" r="6.82" fill="#2563eb"/><path d="M19 123.9a11 11 0 0 1 22 0z" fill="#2563eb"/><circle cx="64" cy="100.25" r="6.82" fill="#2563eb"/><path d="M53 123.9a11 11 0 0 1 22 0z" fill="#2563eb"/><circle cx="98" cy="100.25" r="6.82" fill="#2563eb"/><path d="M87 123.9a11 11 0 0 1 22 0z" fill="#2563eb"/><circle cx="132" cy="100.25" r="6.82" fill="#2563eb"/><path d="M121 123.9a11 11 0 0 1 22 0z" fill="#2563eb"/><circle cx="166" cy="100.25" r="6.82" fill="#2563eb"/><path d="M155 123.9a11 11 0 0 1 22 0z" fill="#2563eb"/><circle cx="260.9" cy="17.9" r="4.6" fill="#2563eb"/><circle cx="274.4" cy="20.2" r="3.9" fill="#60a5fa"/><circle cx="289.3" cy="20.0" r="3.1" fill="#f59e0b"/><circle cx="306.6" cy="17.4" r="3.2" fill="#2fd38a"/><circle cx="321.5" cy="22.0" r="3.3" fill="#a855f7"/><circle cx="335.3" cy="20.8" r="5.4" fill="#2563eb"/><circle cx="352.5" cy="19.4" r="5.4" fill="#60a5fa"/><circle cx="364.3" cy="22.2" r="3.7" fill="#f59e0b"/><circle cx="379.9" cy="17.7" r="3.8" fill="#2fd38a"/><circle cx="398.9" cy="18.1" r="4.5" fill="#a855f7"/><circle cx="262.8" cy="34.2" r="4.4" fill="#2563eb"/><circle cx="274.4" cy="32.4" r="3.5" fill="#60a5fa"/><circle cx="293.1" cy="34.6" r="3.8" fill="#f59e0b"/><circle cx="307.5" cy="34.7" r="3.7" fill="#2fd38a"/><circle cx="323.8" cy="36.2" r="3.6" fill="#a855f7"/><circle cx="337.4" cy="35.2" r="5.2" fill="#2563eb"/><circle cx="353.4" cy="33.7" r="5.5" fill="#60a5fa"/><circle cx="364.7" cy="34.5" r="4.9" fill="#f59e0b"/><circle cx="379.9" cy="34.9" r="3.1" fill="#2fd38a"/><circle cx="398.0" cy="36.6" r="4.4" fill="#a855f7"/><circle cx="264.3" cy="48.9" r="4.7" fill="#2563eb"/><circle cx="277.6" cy="50.5" r="4.1" fill="#60a5fa"/><circle cx="294.0" cy="52.7" r="4.2" fill="#f59e0b"/><circle cx="308.0" cy="47.4" r="4.8" fill="#2fd38a"/><circle cx="322.9" cy="53.0" r="5.1" fill="#a855f7"/><circle cx="335.7" cy="49.3" r="4.7" fill="#2563eb"/><circle cx="349.1" cy="49.8" r="3.4" fill="#60a5fa"/><circle cx="364.7" cy="47.4" r="4.9" fill="#f59e0b"/><circle cx="379.8" cy="48.5" r="4.0" fill="#2fd38a"/><circle cx="399.2" cy="47.5" r="4.1" fill="#a855f7"/><circle cx="262.3" cy="67.3" r="5.0" fill="#2563eb"/><circle cx="279.2" cy="63.7" r="4.0" fill="#60a5fa"/><circle cx="291.2" cy="67.3" r="5.4" fill="#f59e0b"/><circle cx="304.9" cy="63.1" r="3.6" fill="#2fd38a"/><circle cx="320.4" cy="64.9" r="4.5" fill="#a855f7"/><circle cx="335.6" cy="62.0" r="4.0" fill="#2563eb"/><circle cx="351.2" cy="65.4" r="5.4" fill="#60a5fa"/><circle cx="368.1" cy="65.1" r="4.5" fill="#f59e0b"/><circle cx="383.1" cy="62.3" r="5.2" fill="#2fd38a"/><circle cx="398.7" cy="67.2" r="5.0" fill="#a855f7"/><circle cx="261.4" cy="79.4" r="3.3" fill="#2563eb"/><circle cx="277.8" cy="77.4" r="3.2" fill="#60a5fa"/><circle cx="290.3" cy="78.0" r="3.9" fill="#f59e0b"/><circle cx="304.3" cy="77.0" r="3.4" fill="#2fd38a"/><circle cx="319.6" cy="79.2" r="3.1" fill="#a855f7"/><circle cx="339.2" cy="80.7" r="3.4" fill="#2563eb"/><circle cx="350.5" cy="79.1" r="3.9" fill="#60a5fa"/><circle cx="364.7" cy="82.1" r="5.5" fill="#f59e0b"/><circle cx="381.8" cy="79.9" r="3.2" fill="#2fd38a"/><circle cx="394.6" cy="79.1" r="3.7" fill="#a855f7"/><circle cx="264.0" cy="93.0" r="3.1" fill="#2563eb"/><circle cx="279.7" cy="95.2" r="3.4" fill="#60a5fa"/><circle cx="292.3" cy="92.2" r="4.3" fill="#f59e0b"/><circle cx="309.9" cy="97.2" r="4.7" fill="#2fd38a"/><circle cx="320.6" cy="94.2" r="3.4" fill="#a855f7"/><circle cx="338.6" cy="95.2" r="4.9" fill="#2563eb"/><circle cx="351.0" cy="93.3" r="5.0" fill="#60a5fa"/><circle cx="369.9" cy="97.1" r="5.0" fill="#f59e0b"/><circle cx="383.9" cy="96.4" r="3.6" fill="#2fd38a"/><circle cx="397.1" cy="94.1" r="3.1" fill="#a855f7"/><circle cx="259.2" cy="108.7" r="3.6" fill="#2563eb"/><circle cx="278.2" cy="112.7" r="4.1" fill="#60a5fa"/><circle cx="294.6" cy="112.9" r="5.4" fill="#f59e0b"/><circle cx="306.2" cy="108.3" r="3.6" fill="#2fd38a"/><circle cx="320.2" cy="108.2" r="4.6" fill="#a855f7"/><circle cx="339.4" cy="112.0" r="4.2" fill="#2563eb"/><circle cx="352.9" cy="111.8" r="3.2" fill="#60a5fa"/><circle cx="368.0" cy="112.5" r="5.0" fill="#f59e0b"/><circle cx="383.5" cy="109.9" r="3.4" fill="#2fd38a"/><circle cx="398.7" cy="109.0" r="5.0" fill="#a855f7"/><circle cx="264.8" cy="124.4" r="4.0" fill="#2563eb"/><circle cx="279.7" cy="126.3" r="3.4" fill="#60a5fa"/><circle cx="289.8" cy="122.9" r="5.3" fill="#f59e0b"/><circle cx="308.8" cy="122.9" r="5.1" fill="#2fd38a"/><circle cx="324.9" cy="125.9" r="3.9" fill="#a855f7"/><circle cx="337.3" cy="122.8" r="3.0" fill="#2563eb"/><circle cx="354.8" cy="125.9" r="4.3" fill="#60a5fa"/><circle cx="369.6" cy="124.6" r="5.2" fill="#f59e0b"/><circle cx="384.0" cy="123.3" r="3.6" fill="#2fd38a"/><circle cx="395.8" cy="123.4" r="4.5" fill="#a855f7"/><circle cx="260.6" cy="139.5" r="3.3" fill="#2563eb"/><circle cx="279.5" cy="139.1" r="4.1" fill="#60a5fa"/><circle cx="292.5" cy="142.4" r="4.1" fill="#f59e0b"/><circle cx="309.5" cy="140.0" r="4.3" fill="#2fd38a"/><circle cx="322.1" cy="137.1" r="4.1" fill="#a855f7"/><circle cx="335.1" cy="137.0" r="5.0" fill="#2563eb"/><circle cx="350.0" cy="139.8" r="4.8" fill="#60a5fa"/><circle cx="367.3" cy="139.0" r="4.3" fill="#f59e0b"/><circle cx="382.3" cy="141.7" r="3.3" fill="#2fd38a"/><circle cx="397.4" cy="138.5" r="3.7" fill="#a855f7"/><circle cx="263.6" cy="155.0" r="4.4" fill="#2563eb"/><circle cx="278.6" cy="157.5" r="4.1" fill="#60a5fa"/><circle cx="292.7" cy="155.0" r="4.3" fill="#f59e0b"/><circle cx="308.2" cy="154.7" r="4.3" fill="#2fd38a"/><circle cx="321.9" cy="157.6" r="4.7" fill="#a855f7"/><circle cx="339.3" cy="157.7" r="3.6" fill="#2563eb"/><circle cx="352.4" cy="157.7" r="5.1" fill="#60a5fa"/><circle cx="364.8" cy="152.7" r="4.1" fill="#f59e0b"/><circle cx="379.4" cy="153.4" r="3.2" fill="#2fd38a"/><circle cx="398.0" cy="156.7" r="5.2" fill="#a855f7"/><path d="M196 92h44m-10-10l10 10-10 10" stroke="#64748b" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="90" y="200" text-anchor="middle">10 人</text><text x="335" y="200" text-anchor="middle">100 個發現</text></svg><p class="big">深入少數人，回答「<b>為什麼</b>」</p><ul class="qq-tags qual"><li>深度訪談</li><li>田野觀察<small>到現場看</small></li><li>焦點團體</li></ul><p class="warn">樣本少，不能直接代表所有人</p><i class="today-tag">今天練這個</i></div>
+  </div>
+</section>
+
+<section data-group="obs-talk" data-at="13:44" class="slide bleed story-bleed" data-section="observe" data-title="案例：幸運鐵魚 1">
+  <img src="assets/img/cases/iron-weaving.jpg" alt="柬埔寨婦女在織布">
+  <div class="caption top glass r"><p class="kicker">質化研究案例 · 柬埔寨</p><h3>很多婦女和孩童缺鐵，<br>健康狀況不好</h3><p class="step">要怎麼讓她們每天都補到鐵？</p></div>
+</section>
+
+<section data-group="obs-talk" data-at="13:45" class="slide bleed story-bleed" data-section="observe" data-title="案例：幸運鐵魚 2">
+  <img src="assets/img/cases/iron-doorstop.jpg" alt="鐵塊被放在門邊當門擋">
+  <div class="caption top right glass r"><p class="kicker">第一版</p><h3>在煮飯的鍋裡，<br>放一塊鐵</h3><p class="step">結果，婦女把鐵塊拿去擋門</p><p class="ask step"><small>問台下</small>如果你是研究者，下一步怎麼做？</p></div>
+</section>
+
+<section data-group="obs-talk" data-at="13:45" class="slide bleed story-bleed" data-section="observe" data-title="案例：幸運鐵魚 3">
+  <img src="assets/img/cases/iron-fish.jpg" alt="魚形狀的鐵塊被放進鍋裡">
+  <div class="caption  glass r"><p class="kicker">回到當地觀察</p><h3>魚，在當地代表好運</h3><p class="step">於是把鐵塊做成一條幸運魚</p></div>
+</section>
+
+<section data-group="obs-talk" data-at="13:46" class="slide bleed story-bleed" data-section="observe" data-title="案例：幸運鐵魚 4">
+  <img src="assets/img/cases/iron-cooking.jpg" alt="柬埔寨婦女和女孩一起煮飯">
+  <div class="caption top right glass r"><p class="kicker">結果</p><h3>約九成的人<br>每天持續使用</h3><p class="step">到使用者真實的環境裡看，<br>才找得到對的做法</p></div>
+</section>
+
+<section data-group="obs-talk" data-at="13:47" class="slide statement dig-s" data-section="observe" data-title="過場：怎麼挖出需求">
+  <p class="kicker r">Observe · 換你們去挖</p>
+  <h2 class="big r">怎麼挖出使用者<br>真正的需求？</h2>
+  <p class="lead r">答案是<b>訪談</b>。接下來學三件事：</p>
+  <ol class="dig3">
+    <li class="glass step"><b>1</b>一層一層往裡問<small>剝洋蔥</small></li>
+    <li class="glass step"><b>2</b>從「最近一次」開始問<small>問法示範</small></li>
+    <li class="glass step"><b>3</b>避開會帶答案的問法<small>猜題・三不原則</small></li>
+  </ol>
+</section>
+
+<section data-group="obs-talk" data-at="13:47" class="slide onion-s" data-section="observe" data-title="訪談像剝洋蔥">
+  <p class="kicker r">Interview · 剝洋蔥</p>
+  <h2 class="r">一層一層往裡問，聽到真正的原因</h2>
+  <div class="onion-wrap">
+    <div class="onion onion-svg r" aria-hidden="true"><svg viewBox="0 0 440 500"><path class="sprout" d="M220 34 C 214 10, 196 2, 186 0 M220 34 C 228 8, 246 2, 258 4" fill="none" stroke="#86efac" stroke-width="6" stroke-linecap="round"/><g class="ly ly1"><path d="M220 30 C 250 90, 400 150, 400 290 C 400 400, 320 460, 220 460 C 120 460, 40 400, 40 290 C 40 150, 190 90, 220 30 Z" transform="translate(0.0 0.0) scale(1)" fill="#ede9fe" stroke="#a78bfa" stroke-width="3.00"/><text x="220" y="446" text-anchor="middle">說的</text></g><g class="ly ly2"><path d="M220 30 C 250 90, 400 150, 400 290 C 400 400, 320 460, 220 460 C 120 460, 40 400, 40 290 C 40 150, 190 90, 220 30 Z" transform="translate(52.8 72.0) scale(0.76)" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="3.95"/><text x="220" y="408" text-anchor="middle">做的</text></g><g class="ly ly3"><path d="M220 30 C 250 90, 400 150, 400 290 C 400 400, 320 460, 220 460 C 120 460, 40 400, 40 290 C 40 150, 190 90, 220 30 Z" transform="translate(105.6 144.0) scale(0.52)" fill="#fef3c7" stroke="#fbbf24" stroke-width="5.77"/><text x="220" y="370" text-anchor="middle">想的</text></g><g class="ly ly4"><path d="M220 30 C 250 90, 400 150, 400 290 C 400 400, 320 460, 220 460 C 120 460, 40 400, 40 290 C 40 150, 190 90, 220 30 Z" transform="translate(158.4 216.0) scale(0.28)" fill="#fde047" stroke="#f59e0b" stroke-width="10.71"/><text x="220" y="306" text-anchor="middle">在意的</text></g><path class="roots" d="M200 462 l-8 22 M212 464 l-3 26 M228 464 l3 26 M240 462 l8 22" stroke="#d6c7a1" stroke-width="4" stroke-linecap="round"/></svg></div>
+    <div>
+      <ol class="layers">
+        <li class="glass step"><b>說的</b>他嘴巴上怎麼講</li>
+        <li class="glass step"><b>做的</b>他實際上怎麼做</li>
+        <li class="glass step"><b>想的</b>他為什麼這樣做</li>
+        <li class="glass step"><b>在意的</b>他真正在意、害怕的是什麼</li>
+      </ol>
+      <p class="w5h1 step">追問用 <b>5W1H</b>：誰、什麼、何時、哪裡、為什麼、怎麼做</p>
+    </div>
+  </div>
+</section>
+
+<section data-group="obs-talk" data-at="13:48" class="slide chat-s" data-section="observe" data-title="訪談問法示範">
+  <div class="chat-copy">
+    <p class="kicker r">Interview · 例：早八睡過頭</p>
+    <h2 class="r">從「最近一次」<br>開始問</h2>
+    <ol class="chat-tips">
+      <li class="r"><b>1</b>先確認他真的有這個經驗</li>
+      <li class="r"><b>2</b>追問時間、次數、細節</li>
+      <li class="r"><b>3</b>一層一層問到他在想什麼</li>
+    </ol>
+    <p class="chat-warn r">答不出細節、說「記不得」？<br>換一個他有印象的經驗再問</p>
+  </div>
+  <div class="chat">
+    <p class="q step"><i>1</i>你最近一次早八睡過頭是什麼時候？</p>
+    <p class="a step">上週三的統計課</p>
+    <p class="q step"><i>2</i>那天幾點醒？鬧鐘響了幾次？</p>
+    <p class="a step">8 點 10 分才醒，鬧鐘按掉 3 次</p>
+    <p class="q step"><i>3</i>那前一天晚上你在做什麼？</p>
+    <p class="a step">滑手機到兩點多</p>
+    <p class="q step"><i>4</i>那時候你心裡在想什麼？</p>
+    <p class="a step">白天都在忙，只有晚上是自己的⋯⋯</p>
+  </div>
+</section>
+
+<section data-group="obs-talk" data-at="13:49" class="slide quiz-s" data-section="observe" data-title="猜題 1：誘導">
+  <p class="kicker r">猜猜看</p>
+  <h2 class="r flip-h"><span class="h0">如果你被這樣問，<br>你會怎麼回答？</span><span class="h1">換個問法，<br>聽到的就不一樣</span></h2>
+  <div class="flip">
+    <div class="flip-in">
+      <div class="face front glass"><small class="tag">訪談者問</small><p class="q">「早八睡過頭很崩潰吧？」</p><p class="hint">點一下翻牌</p></div>
+      <div class="face back glass"><small class="tag good">✓ 換個問法</small><p class="q">「上次睡過頭那天，<br>醒來之後發生什麼事？」</p><p class="why"><b>原本的問題：</b>答案已經寫在題目裡，對方只能說「對」</p></div>
+    </div>
+    <i class="flip-go step" aria-hidden="true"></i>
+  </div>
+</section>
+
+<section data-group="obs-talk" data-at="13:51" class="slide intro-s rules3-s" data-section="observe" data-title="訪談三不原則">
+  <p class="kicker r">Interview · 整理一下</p>
+  <h2 class="r">訪談的三不原則</h2>
+  <ol class="ibox" style="--n:3">
+    <li class="glass step"><em>1</em><h3>不加入主觀意識</h3><p class="bad">你是不是太懶，<br>才拖到最後？</p><p class="good">那份作業，<br>你是什麼時候開始做的？</p></li>
+    <li class="glass step"><em>2</em><h3>不建議答案</h3><p class="bad">早點排進行事曆，<br>是不是就不會拖了？</p><p class="good">上次趕作業那天，<br>你是怎麼安排的？</p></li>
+    <li class="glass step"><em>3</em><h3>不假設感受</h3><p class="bad">拖到最後一天，<br>一定很焦慮吧？</p><p class="good">交作業前一晚，<br>你心裡在想什麼？</p></li>
+  </ol>
+  <ul class="mines step"><li class="mines-h">其他<br>地雷</li>
+    <li><b>是非題</b><span>「你有拖延症嗎？」</span></li>
+    <li><b>假設性問題</b><span>「如果有提醒 App，<br>你會用嗎？」</span></li>
+    <li><b>「為什麼不⋯」</b><span>「為什麼不<br>早點開始寫？」</span></li>
+    <li><b>幫對方講完</b><span>「所以你就是<br>一直在滑手機？」</span></li>
+    <li><b>「通常⋯」</b><span>「你通常<br>幾點開始寫？」</span></li>
+  </ul>
+</section>
+
+<section data-scene="workdesk" data-at="13:52" class="slide statement workdesk-s" data-section="observe" data-title="下半場：換你們動手">
+  <canvas class="scene3d" width="1000" height="900" aria-hidden="true"></canvas>
+  <div class="wd-copy">
+    <p class="kicker r">動手做 · 13:52–16:00</p>
+    <h2 class="big r">換你們動手，<br>走一次 The Loop</h2>
+    <p class="lead r">每個練習前會先講怎麼做，<br>忘了就看右邊的小抄</p>
+  </div>
+</section>
+
+<section data-group="observe" data-at="13:52" class="slide statement" data-section="dt" data-title="今天的題目">
+  <p class="kicker r">Today's challenge · 全班同一題</p>
+  <h2 class="big r">作業總是拖到<br>截止前一晚才開始做</h2>
+  <p class="lead r">三段練習都用這一題，前一段的便利貼就是下一段的材料</p>
+</section>
+
+<section data-at="13:53" class="slide intro-s notes-s" data-section="observe" data-title="說明：怎麼記筆記">
+  <p class="kicker r">Interview · 三人一組：受訪、主訪、副訪</p>
+  <h2 class="r">主訪挖下去，副訪記下來</h2>
+  <div class="roles2">
+    <div class="glass step"><p class="role-tag">主訪・負責問</p><h3>聽到行為，再挖想法</h3><ul>
+      <li><b>想</b>「那時候你心裡在想什麼？」</li>
+      <li><b>感受</b>「那一刻的感覺是？」</li>
+      <li><b>他的用詞</b>「你說『很煩』，是哪種煩？」</li>
+      <li><b>說不下去</b>「可以多說一點嗎？」然後停 3 秒</li>
+      <li><b>對不起來</b>「你說想早點寫，那天怎麼沒開始？」</li>
+    </ul></div>
+    <div class="glass step"><p class="role-tag">副訪・負責記</p><h3>一張一句，記下「因為」</h3><ul>
+      <li>照他說的寫，原話加引號</li>
+      <li>寫成「⋯⋯，因為⋯⋯」</li>
+      <li>跟你原本想的不一樣的，最值得記</li>
+    </ul><p class="eg">他常常早八睡過頭，<br>因為前一晚滑手機滑到兩點多</p></div>
+  </div>
+</section>
+
+<section data-at="13:54" class="slide task" data-section="observe" data-title="練習 1：三人互訪">
+  <div class="task-copy">
+    <p class="kicker r">Practice 1 · 三人一組</p>
+    <h2 class="r">三人一組，<br>輪流當受訪者</h2>
+    <p class="task-topic glass r hide-run"><small>全班同一題</small>作業總是拖到截止前一晚才開始做</p>
+    <ol class="steps notes-color tight  r"><li data-phase="840"><i class="pi y"></i><span class="clw"><span class="cl">第 1 輪（4 分）：</span><span class="cl">A 受訪・B 主訪・C 副訪記</span></span></li><li data-phase="600"><i class="pi y"></i><span class="clw"><span class="cl">第 2 輪（4 分）：</span><span class="cl">B 受訪・C 主訪・A 副訪記</span></span></li><li data-phase="360"><i class="pi y"></i><span class="clw"><span class="cl">第 3 輪（4 分）：</span><span class="cl">C 受訪・A 主訪・B 副訪記</span></span></li><li data-phase="120"><i class="pi y"></i><span class="clw"><span class="cl">整理（2 分）：</span><span class="cl">副訪補完便利貼，</span><span class="cl">沒寫完的句子補清楚</span></span></li></ol>
+    <details class="cheat fold"><summary class="cheat-h">訪談小抄</summary><div class="cheat-body"><p class="cheat-w">先問「最近一次」・追問幾點、幾次<br>聽到行為 → 「那時候心裡在想什麼？」「感覺是？」<br>追問他的用詞：「你說『很煩』，是哪種煩？」<br>想說「我也是」→ 先忍住，改問「你那次是怎樣？」</p><p class="cheat-h sub">對方卡住時</p><p class="cheat-w">偏題 → 拉回「最近一次」・講不停 → 挑一點追問<br>太簡短 → 請他舉個例子・不想講 → 換個輕鬆的問題</p></div></details>
+  </div>
+  <div class="task-side">
+    <div class="timer sm r" data-timer="840" data-label="練習 1：三人互訪"></div>
+    <div class="task-btns r"><button type="button" data-reset>倒數重來</button></div>
+  </div>
+</section>
+
+<section data-at="14:08" class="slide empmap-s" data-section="observe" data-title="說明：同理心地圖">
+  <div class="em-left">
+    <p class="kicker r">Empathy Map · 同理心地圖</p>
+    <h2 class="r">站到使用者的<br>位置看</h2>
+    <div class="em-def">
+      <p class="step" data-o="1"><b>是什麼</b>把訪談聽到的，分進「說、想、做、感受」四格</p>
+      <p class="step" data-o="6"><b>為什麼</b>說的、想的、做的常常不一樣，對不起來的地方就是痛點</p>
+    </div>
+    <div class="em-guide step" data-o="7"><p>分不清放哪一格？</p>
+      <ul><li><span>他講的</span><b>說</b></li><li><span>他做的</span><b>做</b></li><li><span>他心裡想的</span><b>想</b></li><li><span>他的情緒</span><b>感受</b></li></ul></div>
+  </div>
+  <div class="emap2 r">
+    <div class="band top outer"><p class="side">外面・看得到</p></div><div class="band bot inner"><p class="side">心裡・看不到</p></div>
+    <div class="b think step" data-o="4"><h4>想</h4><p>沒講出口的念頭</p><span class="note">「再睡 5 分鐘應該還來得及」</span><span class="note">「反正老師不一定會點名」</span></div>
+    <div class="b feel step" data-o="5"><h4>感受</h4><p>當下的情緒</p><span class="note">衝進教室時好丟臉</span><span class="note">看到老師在點名，很慌</span></div>
+    <div class="avatar"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#ffd9b8"/><circle cx="42" cy="54" r="6" fill="#172733"/><circle cx="78" cy="54" r="6" fill="#172733"/><path d="M42 78q18 14 36 0" fill="none" stroke="#172733" stroke-width="5" stroke-linecap="round"/><circle cx="30" cy="72" r="7" fill="#fda4af" opacity=".7"/><circle cx="90" cy="72" r="7" fill="#fda4af" opacity=".7"/><path d="M8 52q4-46 52-46t52 46q-14-22-52-24t-52 24z" fill="#4c3a7a"/></svg><span>早八睡過頭的同學</span></div>
+    <div class="b say step" data-o="2"><h4>說</h4><p>講出口的原話</p><span class="note">「我明明有設鬧鐘啊」</span><span class="note">「明天一定早點睡」</span></div>
+    <div class="b do step" data-o="3"><h4>做</h4><p>實際做了什麼</p><span class="note">鬧鐘響了按掉，又睡回去</span><span class="note">睡前滑手機滑到兩點</span></div>
+  </div>
+</section>
+
+<section data-at="14:09" class="slide intro-s notes2map-s" data-section="observe" data-title="說明：同理心地圖・怎麼貼">
+  <p class="kicker r">Empathy Map · 便利貼怎麼貼</p>
+  <h2 class="r">訪談寫下的便利貼，貼到哪一格？</h2>
+  <ul class="n2m step"><li class=""><p class="pn">「我明明有設三個鬧鐘啊」</p><p class="pt"><b class="q o">說</b><span>引號裡是他的原話</span></p></li><li class=""><p class="pn">鬧鐘響了按掉，又睡回去</p><p class="pt"><b class="q o">做</b><span>他做了什麼</span></p></li><li class=""><p class="pn">「那時候想說，<br>再睡 5 分鐘還來得及」</p><p class="pt"><b class="q i">想</b><span>他說出當時的念頭</span></p></li><li class=""><p class="pn">覺得很丟臉，因為進教室<br>大家都在看他</p><p class="pt"><b class="q i">感受</b><span>前半句是情緒，<br>「因為」留給分群</span></p></li></ul>
+  <ul class="n2m step"><li class=""><p class="pn">前一晚滑手機滑到兩點，<br>因為睡不著</p><p class="pt"><b class="q o">做</b><span>看前半句，不用拆</span></p></li><li class=""><p class="pn">「每次都跟自己說<br>明天一定早點睡」</p><p class="pt"><b class="q o">說</b><span>引號裡是他的原話</span></p></li><li class="bad"><p class="pn">他應該就是懶</p><p class="pt"><b class="q x">不貼</b><span>這是你的猜測，<br>回去問他那天怎麼了</span></p></li><li class="bad"><p class="pn">很累</p><p class="pt"><b class="q x">補一句</b><span>看不懂，<br>改成「早上起來很累」</span></p></li></ul>
+  <p class="n2m-rule step"><b>一張不拆，看前半句</b>：他講的→說・他做的→做・他心裡想的→想・他的情緒→感受<i class="sep"></i><b>你自己的猜測不貼</b></p>
+</section>
+
+<section data-at="14:10" class="slide task" data-section="observe" data-title="練習 2：同理心地圖">
+  <div class="task-copy">
+    <p class="topic-bar r"><b>題目</b>作業總是拖到截止前一晚才開始做</p>
+    <p class="kicker r">Practice 2 · 全組一起</p>
+    <h2 class="r">把聽到的，<br>貼成同理心地圖</h2>
+    <ol class="steps notes-color tight  r"><li data-phase="600"><i class="pi y"></i><span class="clw"><span class="cl">看每張的前半句，</span><span class="cl">分到四格，</span><span class="cl">不用拆（6 分）</span></span></li><li data-phase="240"><i class="pi y"></i><span class="clw"><span class="cl">圈出重複出現的痛點（4 分）</span></span></li></ol>
+    <figure class="paper-fig r"><svg viewBox="0 0 320 160" width="320" height="160" aria-hidden="true"><rect x="2" y="2" width="316" height="156" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><path d="M160 4v152M4 80h312" stroke="#cbd5e1" stroke-width="2"/><text x="10" y="28" font-size="22" font-weight="800" fill="#94a3b8">說</text><text x="168" y="28" font-size="22" font-weight="800" fill="#94a3b8">做</text><text x="10" y="106" font-size="22" font-weight="800" fill="#94a3b8">想</text><text x="168" y="106" font-size="22" font-weight="800" fill="#94a3b8">感受</text><rect x="52" y="12" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="92" y="16" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="70" y="44" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="214" y="12" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="254" y="18" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="226" y="46" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="50" y="92" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="92" y="98" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="64" y="124" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="224" y="90" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="262" y="96" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="236" y="124" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><circle cx="160" cy="80" r="14" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/><ellipse cx="88" cy="28" rx="44" ry="21" fill="none" stroke="#172733" stroke-width="3"/><ellipse cx="262" cy="108" rx="48" ry="24" fill="none" stroke="#172733" stroke-width="3"/></svg><figcaption><b>看前半句貼哪格</b>他講的→說・他做的→做<br>他覺得→想・他的情緒→感受</figcaption></figure>
+  </div>
+  <div class="task-side">
+    
+    <div class="timer sm r" data-timer="600" data-label="練習 2：同理心地圖"></div>
+    <div class="task-btns r"><button type="button" data-reset>倒數重來</button></div>
+  </div>
+</section>
+
+<section data-at="14:20" class="slide break" data-section="break" data-title="中場休息">
+  <div class="task-copy">
+    <p class="kicker r">Break</p>
+    <h2 class="r">休息一下</h2>
+    <p class="lead r">回來進 Reflect：<br>把痛點收斂成一個好問題</p>
+    <p class="back r" data-back></p>
+  </div>
+  <div class="timer r" data-timer="600" data-label="中場休息" data-break></div>
+</section>
+
+<section data-scene="reflectwall" data-at="14:30" class="slide chap" data-section="reflect" data-title="章節：Reflect 對焦目標">
+  <div class="chap-3d r"><canvas class="scene3d" width="900" height="760" aria-hidden="true"></canvas></div>
+  <div class="chap-copy">
+    <p class="chap-k r"><b>03</b>Reflect</p>
+    <h2 class="r">把一堆痛點，<br>收斂成一個好問題</h2>
+    <p class="lead r">對焦目標</p>
+  </div>
+</section>
+
+<section data-at="14:30" class="slide ladder-q" data-section="reflect" data-title="小男孩的需求是什麼？">
+  <img class="kid r" src="assets/img/ladder-kids.jpg" alt="三個小孩攀在木圍牆上，最左邊的男孩搆不到頂端">
+  <div class="ladder-copy">
+    <p class="kicker r">Think</p>
+    <h2 class="r">最左邊這個小男孩，<br>需要的是什麼？</h2>
+    <p class="lead step">直覺答案：一把梯子。真的嗎？</p>
+  </div>
+</section>
+
+<section data-at="14:31" class="slide ladder" data-section="reflect" data-title="往上問 Why">
+  <h2 class="r">往根本需求想，解法會更多</h2>
+  <div class="stair">
+    <div class="how-band" aria-hidden="true"><span>How · 具體的解法</span></div>
+    <div class="lvl first r">
+      <svg viewBox="0 0 1600 900" aria-hidden="true"><path class="how" pathLength="1" d="M200 660 L193.0 724"/><path class="how" pathLength="1" d="M320 660 L353.0 724"/></svg>
+      <span class="need" style="left:120px;top:584px">想爬上去</span><span class="chip hl" style="left:118px;top:724px;--j:1">梯子</span><span class="chip" style="left:278px;top:724px;--j:1">椅子</span>
+    </div>
+    <div class="lvl step">
+      <svg viewBox="0 0 1600 900" aria-hidden="true"><path class="why" pathLength="1" d="M330 578 C 330 518.0, 390 518.0, 466 518.0"/><polygon class="why-head" points="478,518.0 462,509.0 462,527.0"/><path class="how" pathLength="1" d="M560 556 L553.0 724"/><path class="how" pathLength="1" d="M680 556 L713.0 724"/></svg>
+      <span class="why-tag" style="left:296px;top:456.0px">Why ↑</span><span class="need" style="left:480px;top:480px">想看到對面</span><span class="chip" style="left:478px;top:724px;--j:1">電鑽</span><span class="chip" style="left:638px;top:724px;--j:1">自拍棒</span>
+    </div>
+    <div class="lvl step">
+      <svg viewBox="0 0 1600 900" aria-hidden="true"><path class="why" pathLength="1" d="M690 474 C 690 414.0, 750 414.0, 826 414.0"/><polygon class="why-head" points="838,414.0 822,405.0 822,423.0"/><path class="how" pathLength="1" d="M920 452 L913.0 724"/><path class="how" pathLength="1" d="M1040 452 L1073.0 724"/></svg>
+      <span class="why-tag" style="left:656px;top:352.0px">Why ↑</span><span class="need" style="left:840px;top:376px">想融入同儕</span><span class="chip" style="left:838px;top:724px;--j:1">麥當勞</span><span class="chip" style="left:998px;top:724px;--j:1">Switch</span>
+    </div>
+    <div class="lvl step">
+      <svg viewBox="0 0 1600 900" aria-hidden="true"><path class="why" pathLength="1" d="M1050 370 C 1050 310.0, 1110 310.0, 1186 310.0"/><polygon class="why-head" points="1198,310.0 1182,301.0 1182,319.0"/><path class="how" pathLength="1" d="M1340.0 348 L1340.0 724"/></svg>
+      <span class="why-tag" style="left:1016px;top:248.0px">Why ↑</span><span class="need top" style="left:1200px;top:272px">有趣的話題</span><span class="chip more" style="left:1265px;top:724px;--j:0">⋯⋯</span>
+    </div>
+    <p class="legend r"><b class="up">↗ Why</b>往上問背後的需求<b class="down">↓ How</b>往下想具體的解法</p>
+  </div>
+</section>
+
+<section data-at="14:32" class="slide why5" data-section="reflect" data-title="5 Why：往上挖到根本需求">
+  <p class="kicker r">Method · 5 Why</p>
+  <h2 class="r">連問 5 次「為什麼」，找到真正的需求</h2>
+  <div class="why5-body">
+    <ol class="chain">
+      <li class="lv0 r"><span class="q">問題</span><b>早八總是爬不起來</b></li>
+      <li class="step"><span class="q"><em>Why 1</em>為什麼爬不起來？</span><b>前一晚太晚睡</b></li>
+      <li class="step"><span class="q"><em>Why 2</em>為什麼太晚睡？</span><b>睡前一直滑手機，停不下來</b></li>
+      <li class="step"><span class="q"><em>Why 3</em>為什麼停不下來？</span><b>想多放鬆一下才甘願睡</b></li>
+      <li class="step"><span class="q"><em>Why 4</em>為什麼要放鬆那麼久？</span><b>一整天下來，只有這時候是自己的</b></li>
+      <li class="root step"><span class="q"><em>Why 5</em>為什麼只有這時候？</span><b>白天都在配合課表和別人的安排</b></li>
+    </ol>
+    <div class="tips glass r">
+      <p class="tag">怎麼問</p>
+      <ol>
+        <li><b>拿上一個答案再問</b>每一次都接著前一句問「為什麼？」</li>
+        <li><b>答案寫事實或感受</b>不要寫成解法，例如<span class="nw">「買一個更大聲的鬧鐘」</span></li>
+        <li><b>問到「人」就可以停</b>出現感受或動機就能停，<span class="nw">不必剛好 5 次</span></li>
+        <li class="lazy"><b>卡在「懶」？</b>那是標籤，不是原因。改問「那天打開作業時，發生了什麼？」</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section data-at="14:33" class="slide hmw-s" data-section="reflect" data-title="How Might We：換個問法">
+  <p class="kicker r">Tool · How Might We</p>
+  <h2 class="r">換個問法：我們可以如何⋯⋯？</h2>
+  <div class="hmw-one">
+    <ol>
+      <li class="glass r"><b>How</b>相信有方法</li>
+      <li class="glass r"><b>Might</b>答案不只一種</li>
+      <li class="glass r"><b>We</b>大家一起想</li>
+    </ol>
+    <div class="pair">
+      <div class="sticky w step"><small>問題</small><h3>早八總是爬不起來</h3></div>
+      <p class="arrow step" aria-hidden="true">↓</p>
+      <div class="sticky t step r2"><small>How might we</small><h3>我們可以如何讓<br>「起床」不再那麼痛苦？</h3></div>
+    </div>
+  </div>
+</section>
+
+<section data-at="14:34" class="slide hmw-lv" data-section="reflect" data-title="從哪一層寫 HMW">
+  <p class="kicker r">How Might We · 找對層次</p>
+  <h2 class="r">從哪一層寫 HMW？</h2>
+  <div class="bands">
+    <div class="band narrow r"><span class="lvl-tag">太窄<small>貼著解法</small></span><p class="hmw-card"><small class="from">只想到一個做法</small>我們可以如何讓<b>鬧鐘更大聲</b>？</p><span class="verdict">答案只剩一個</span></div>
+    <div class="band good step"><span class="lvl-tag">剛剛好<small>Why 1–3</small></span><div class="cards"><p class="hmw-card"><small class="from">接 Why 1・太晚睡</small>我們可以如何讓人<b>更願意早點上床</b>？</p><p class="hmw-card"><small class="from">接 Why 3・想多放鬆一下</small>我們可以如何讓人<br><b>不靠滑手機也能放鬆</b>？</p></div><span class="verdict">想得出很多種解法</span></div>
+    <div class="band broad step"><span class="lvl-tag">太廣<small>Why 5</small></span><p class="hmw-card"><small class="from">接 Why 5・都在配合別人</small>我們可以如何讓<b>大學生的生活更自由</b>？</p><span class="verdict">太大，不知道從哪想</span></div>
+  </div>
+  <p class="rule step">好的 HMW：<b>窄到能馬上開始想，寬到留得下好幾種解法。</b></p>
+</section>
+
+<section data-at="14:35" class="slide intro-s" data-section="reflect" data-title="說明：便利貼分群">
+  <p class="kicker r">Affinity · 分群</p>
+  <h2 class="r">把便利貼分群，找出最痛的</h2>
+  <ol class="ibox flow-arrows" style="--n:3">
+    <li class="glass step"><em>1</em><h3>念出來、貼一起</h3><p>輪流念自己的便利貼，意思相近的貼在同一區</p></li>
+    <li class="glass step"><em>2</em><h3>照原因分，不照主題分</h3><p>「因為一樣的原因」才放一起，不是看到同一個關鍵字就放一起</p></li>
+    <li class="glass step"><em>3</em><h3>每群下一句標題</h3><p>標題要包含原因和需求</p><p class="ex">白天都在忙，想留點自己的時間，只好晚睡</p></li>
+  </ol>
+</section>
+
+<section data-at="14:35" class="slide intro-s affinity-demo-s" data-section="reflect" data-title="說明：便利貼分群・示範">
+  <p class="kicker r">Affinity · 分群示範・例：早八睡過頭</p>
+  <h2 class="r">照原因分群，每群下一句標題</h2>
+  <div class="afg3"><div class="afg"><p class="afg-name step" data-o="2">白天都在忙，想留點<br>自己的時間，只好晚睡</p><ul class="afg-notes step" data-o="1"><li><i>說</i>「白天上課又打工，<br>晚上才是自己的時間」</li><li><i>做</i>睡前滑手機滑到兩點</li><li><i>說</i>「每次都跟自己說<br>明天一定早點睡」</li></ul></div><div class="afg"><p class="afg-name step" data-o="2">剛醒時腦袋不清楚，<br>以為自己還來得及</p><ul class="afg-notes step" data-o="1"><li><i>說</i>「我明明有設三個鬧鐘啊」</li><li><i>做</i>鬧鐘響了按掉，又睡回去</li><li><i>想</i>「那時候想說，<br>再睡 5 分鐘還來得及」</li></ul></div><div class="afg"><p class="afg-name step" data-o="2">遲到進去很尷尬，<br>乾脆就不去了</p><ul class="afg-notes step" data-o="1"><li><i>感</i>覺得很丟臉，因為進教室<br>大家都在看他</li><li><i>想</i>「反正老師不一定會點名」</li><li><i>做</i>上學期早八只去一半，<br>因為有錄影可以補</li></ul></div></div>
+  <p class="afg-bad step" data-o="3"><b>✕ 照關鍵字分</b>「手機」一群、「鬧鐘」一群：同樣寫到手機，原因可能完全不一樣<i class="sep"></i><b>○ 標題</b>寫成一句話：<span class="nw">原因＋他想要的</span></p>
+</section>
+
+<section data-at="14:36" class="slide task" data-section="reflect" data-title="練習 3：分類與 5 Why">
+  <div class="task-copy">
+    <p class="topic-bar r"><b>題目</b>作業總是拖到截止前一晚才開始做</p>
+    <p class="kicker r">Practice 3 · 全組一起</p>
+    <h2 class="r">挑一個最痛的，<br>連問 5 次 Why</h2>
+    <ol class="steps notes-color tight  r"><li data-phase="720"><i class="pi y"></i><span class="clw"><span class="cl">把痛點照原因分群，</span><span class="cl">每群下一句標題（3 分）</span></span></li><li data-phase="540"><i class="pi rd"></i><span class="clw"><span class="cl">挑一個最痛的：</span><span class="cl">每人 2 張紅色圓點，</span><span class="cl">貼在最痛的那一群（1 分）</span></span></li><li data-phase="480"><i class="pi g"></i><span class="clw"><span class="cl">綠色便利貼：</span><span class="cl">拿上一個答案再問「為什麼？」（8 分）</span></span></li></ol>
+    <figure class="paper-fig r"><svg viewBox="0 0 320 160" width="320" height="160" aria-hidden="true"><rect x="2" y="2" width="146" height="156" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><rect x="12" y="12" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="12" y="42" width="58" height="6" rx="3" fill="#94a3b8"/><rect x="46" y="12" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="12" y="42" width="58" height="6" rx="3" fill="#94a3b8"/><rect x="80" y="12" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="12" y="42" width="58" height="6" rx="3" fill="#94a3b8"/><rect x="12" y="60" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="12" y="90" width="58" height="6" rx="3" fill="#94a3b8"/><rect x="46" y="60" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="12" y="90" width="58" height="6" rx="3" fill="#94a3b8"/><rect x="80" y="60" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="12" y="90" width="58" height="6" rx="3" fill="#94a3b8"/><rect x="12" y="108" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="12" y="138" width="58" height="6" rx="3" fill="#94a3b8"/><rect x="46" y="108" width="30" height="24" rx="4" fill="#fde68a" opacity="1"/><rect x="12" y="138" width="58" height="6" rx="3" fill="#94a3b8"/><circle cx="124" cy="70" r="7" fill="#ef4444"/><circle cx="124" cy="86" r="7" fill="#ef4444"/><circle cx="138" cy="78" r="7" fill="#ef4444"/><path d="M152 80h16" stroke="#94a3b8" stroke-width="3"/><path d="M166 73l8 7-8 7" fill="none" stroke="#94a3b8" stroke-width="3"/><rect x="178" y="2" width="140" height="156" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><rect x="198" y="8" width="24" height="24" rx="4" fill="#86efac" opacity="1"/><rect x="198" y="37" width="24" height="24" rx="4" fill="#86efac" opacity="1"/><rect x="198" y="66" width="24" height="24" rx="4" fill="#86efac" opacity="1"/><rect x="198" y="95" width="24" height="24" rx="4" fill="#86efac" opacity="1"/><rect x="198" y="124" width="24" height="24" rx="4" fill="#86efac" opacity="1"/><path d="M210 32v5M210 61v5M210 90v5M210 119v5" stroke="#16a34a" stroke-width="2"/></svg><figcaption><b>左：同理心地圖分群</b>黃色分群、下標題，<em class="red">紅點</em>投最痛的一群<br><b>右：新的 A3 左邊</b>綠色往下接 5 個 Why</figcaption></figure>
+    <details class="cheat fold"><summary class="cheat-h">怎麼問</summary><div class="cheat-body"><p class="cheat-w">拿上一個答案再問・寫事實或感受，不寫解法<br>問到「人」的感受或動機就可以停</p><p class="cheat-h sub">卡在「懶」「沒毅力」？</p><p class="cheat-w">那是標籤，不是原因 → 改問「那天發生了什麼？」<br>或「哪一次很早就開始？那次有什麼不一樣？」</p></div></details>
+  </div>
+  <div class="task-side">
+    <div class="timer sm r" data-timer="720" data-label="練習 3：分類與 5 Why"></div>
+    <div class="task-btns r"><button type="button" data-reset>倒數重來</button></div>
+  </div>
+</section>
+
+<section data-at="14:48" class="slide hmw8-s" data-section="reflect" data-title="HMW 的 8 個切入點">
+  <p class="kicker r">How Might We · 8 個切入點</p>
+  <h2 class="r">同一個問題，換 8 個角度問</h2>
+  <p class="lead r">例：早八總是爬不起來</p>
+  <ol class="hmw8">
+    <li class="glass step"><em>01</em><h3>放大好的</h3><p>我們可以如何讓早上第一個小時，變成一天最期待的時段？</p></li>
+    <li class="glass step"><em>02</em><h3>減少壞的</h3><p>我們可以如何讓起床那一刻不那麼痛苦？</p></li>
+    <li class="glass step"><em>03</em><h3>負面變機會</h3><p>我們可以如何把賴床的那 10 分鐘，變成有用的時間？</p></li>
+    <li class="glass step"><em>04</em><h3>挑戰理所當然</h3><p>我們可以如何讓「放鬆＝滑手機」不再是唯一選項？</p></li>
+    <li class="glass step"><em>05</em><h3>增加自主</h3><p>我們可以如何讓大學生自己決定每天的節奏？</p></li>
+    <li class="glass step"><em>06</em><h3>換個時機</h3><p>我們可以如何讓放鬆的時間提早發生？</p></li>
+    <li class="glass step"><em>07</em><h3>照顧不同人</h3><p>我們可以如何幫通勤很遠的學生準時趕上早八？</p></li>
+    <li class="glass step"><em>08</em><h3>借用情境</h3><p>我們可以如何讓起床像週末出去玩那天一樣容易？</p></li>
+  </ol>
+</section>
+
+<section data-at="14:49" class="slide task" data-section="reflect" data-title="練習 4：寫 HMW">
+  <div class="task-copy">
+    <p class="topic-bar r"><b>題目</b>作業總是拖到截止前一晚才開始做</p>
+    <p class="kicker r">Practice 4 · 每個人</p>
+    <h2 class="r">把原因寫成<br><span class="nw">「我們可以如何⋯⋯？」</span></h2>
+    <ol class="steps notes-color tight  r"><li data-phase="360"><i class="pi g"></i><span class="clw"><span class="cl">從 5 Why 挑剛剛好的一層（1 分）</span></span></li><li data-phase="300"><i class="pi t"></i><span class="clw"><span class="cl">湖水綠長條便利貼：</span><span class="cl">每人寫 2 張 HMW（5 分）</span></span></li></ol>
+    <figure class="paper-fig r"><svg viewBox="0 0 320 160" width="320" height="160" aria-hidden="true"><rect x="2" y="2" width="316" height="156" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><rect x="22" y="8" width="26" height="26" rx="4" fill="#86efac" opacity="1"/><rect x="22" y="37" width="26" height="26" rx="4" fill="#86efac" opacity="1"/><rect x="22" y="66" width="26" height="26" rx="4" fill="#86efac" opacity="1" stroke="#16a34a" stroke-width="3"/><rect x="22" y="95" width="26" height="26" rx="4" fill="#86efac" opacity="1"/><rect x="22" y="124" width="26" height="26" rx="4" fill="#86efac" opacity="1"/><rect x="96" y="50" width="64" height="24" rx="4" fill="#5eead4" opacity="1"/><rect x="168" y="50" width="64" height="24" rx="4" fill="#5eead4" opacity="1"/><rect x="240" y="50" width="64" height="24" rx="4" fill="#5eead4" opacity="1"/><rect x="96" y="94" width="64" height="24" rx="4" fill="#5eead4" opacity="1"/><rect x="168" y="94" width="64" height="24" rx="4" fill="#5eead4" opacity="1"/><rect x="240" y="94" width="64" height="24" rx="4" fill="#5eead4" opacity="1"/></svg><figcaption><b>同一張 A3</b>左邊：5 Why，挑剛剛好的一層<br>右邊：每人 2 張湖水綠 HMW</figcaption></figure>
+    <details class="cheat fold"><summary class="cheat-h">卡住時，換個角度</summary><div class="cheat-body"><ul class="cap-cheat angle-cheat"><li>放大好的</li><li>減少壞的</li><li>負面變機會</li><li>挑戰理所當然</li><li>增加自主</li><li>換個時機</li><li>照顧不同人</li><li>借用情境</li></ul></div></details>
+  </div>
+  <div class="task-side">
+    <div class="timer sm r" data-timer="360" data-label="練習 4：寫 HMW"></div>
+    <div class="task-btns r"><button type="button" data-reset>倒數重來</button></div>
+  </div>
+</section>
+
+<section data-at="14:55" class="slide task" data-section="reflect" data-title="AI 操作：AI 檢查 HMW">
+  <div class="task-copy">
+    <p class="kicker r">AI · 各組用手機或筆電</p>
+    <h2 class="r">自己寫完，<br>再請 AI 檢查</h2>
+    <ol class="steps notes-color tight  r"><li data-phase="300"><i class="pi b"></i><span class="clw"><span class="cl">掃 QR code，</span><span class="cl">把根本原因和你寫的 HMW 貼給 AI（1 分）</span></span></li><li data-phase="240"><i class="pi b"></i><span class="clw"><span class="cl">看 AI 指出的問題：</span><span class="cl">有沒有寫進解法、太窄或太廣（2 分）</span></span></li><li data-phase="120"><i class="pi t"></i><span class="clw"><span class="cl">自己決定要不要改，</span><span class="cl">改好的湖水綠便利貼貼回 A3（2 分）</span></span></li></ol>
+    <div class="qr-mini glass r"><div class="qr" data-qr-prompt="reflect"></div><p><b>掃我複製 prompt</b>請 AI 檢查你的 HMW</p></div>
+  </div>
+  <div class="task-side">
+    <div class="timer sm r" data-timer="300" data-label="AI 操作：AI 檢查 HMW"></div>
+    <div class="task-btns r"><button type="button" data-reset>倒數重來</button></div>
+  </div>
+</section>
+
+<section data-at="15:00" class="slide task" data-section="reflect" data-title="練習 5：每人三票">
+  <div class="task-copy">
+    <p class="topic-bar r"><b>題目</b>作業總是拖到截止前一晚才開始做</p>
+    <p class="kicker r">Vote · 每個人</p>
+    <h2 class="r">每人三票，<br>選出要解的一題</h2>
+    <ol class="steps notes-color tight  r"><li data-phase="180"><i class="pi rd"></i><span class="clw"><span class="cl">每人 3 張紅色圓點，</span><span class="cl">貼在想解的 HMW（2 分）</span></span></li><li data-phase="60"><i class="pi b"></i><span class="clw"><span class="cl">最高票寫在 A3 最上面（1 分）</span></span></li></ol>
+    <figure class="paper-fig r"><svg viewBox="0 0 320 160" width="320" height="160" aria-hidden="true"><rect x="2" y="2" width="316" height="156" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><rect x="22" y="8" width="26" height="26" rx="4" fill="#86efac" opacity="0.35"/><rect x="22" y="37" width="26" height="26" rx="4" fill="#86efac" opacity="0.35"/><rect x="22" y="66" width="26" height="26" rx="4" fill="#86efac" opacity="0.35"/><rect x="22" y="95" width="26" height="26" rx="4" fill="#86efac" opacity="0.35"/><rect x="22" y="124" width="26" height="26" rx="4" fill="#86efac" opacity="0.35"/><rect x="96" y="10" width="212" height="22" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" opacity="1"/><rect x="96" y="50" width="64" height="24" rx="4" fill="#5eead4" opacity="1"/><rect x="168" y="50" width="64" height="24" rx="4" fill="#5eead4" opacity="1"/><rect x="240" y="50" width="64" height="24" rx="4" fill="#5eead4" opacity="1"/><rect x="96" y="94" width="64" height="24" rx="4" fill="#5eead4" opacity="1"/><rect x="168" y="94" width="64" height="24" rx="4" fill="#5eead4" opacity="1"/><rect x="240" y="94" width="64" height="24" rx="4" fill="#5eead4" opacity="1"/><circle cx="112" cy="64" r="7" fill="#ef4444"/><circle cx="128" cy="64" r="7" fill="#ef4444"/><circle cx="144" cy="64" r="7" fill="#ef4444"/><circle cx="256" cy="64" r="7" fill="#ef4444"/><circle cx="184" cy="120" r="7" fill="#ef4444"/></svg><figcaption><b>紅點貼在湖水綠 HMW 上</b>最高票寫在 A3 最上面（框起來）</figcaption></figure>
+    <details class="cheat fold"><summary class="cheat-h">投票前想一下</summary><div class="cheat-body"><p class="cheat-w">窄到能馬上開始想<br>寬到留得下好幾種解法</p></div></details>
+  </div>
+  <div class="task-side">
+    <div class="timer sm r" data-timer="180" data-label="練習 5：每人三票"></div>
+    <div class="task-btns r"><button type="button" data-reset>倒數重來</button></div>
+  </div>
+</section>
+
+<section data-scene="makebuild" data-at="15:03" class="slide chap" data-section="make" data-title="章節：Make 實現想法與迭代驗證">
+  <div class="chap-3d r"><canvas class="scene3d" width="900" height="760" aria-hidden="true"></canvas></div>
+  <div class="chap-copy">
+    <p class="chap-k r"><b>04</b>Make</p>
+    <h2 class="r"><span class="nw">用 AI 把點子想大，</span><br><span class="nw">再做出來讓別人試</span></h2>
+    <p class="lead r">實現想法與迭代驗證：做出來、給人試、再改一版</p>
+  </div>
+</section>
+
+<section data-at="15:03" class="slide flow-s flow3-s" data-section="make" data-title="Make 的三步">
+  <p class="kicker r">Make · 15:03 起</p>
+  <h2 class="r">三步做出故事版，最後上台分享</h2>
+  <ol class="flow5 flow3 flow4">
+    <li class="glass r"><b>AI 點子發想</b><span>先自己想一輪，<br>再抽能力卡、用 AI，<br>最後選一個</span><small>10 分</small></li>
+    <li class="glass r"><b>AI 故事版</b><span>掃 QR code 回答 6 題，<br>請 AI 畫成四格漫畫</span><small>12 分</small></li>
+    <li class="glass r"><b>跨組測試</b><span>派兩人到隔壁組：<br>一人講、一人記，<br>請他們當使用者提問，<br>回組再改一版</span><small>8 分</small></li>
+    <li class="glass r"><b>上台分享</b><span>每組 2 分鐘，<br>講測試後改了什麼</span><small>15:44 起</small></li>
+  </ol>
+  <p class="flow-out r">做完會有：<b>一張改過一版的故事版</b>，帶上台分享</p>
+</section>
+
+<section data-at="15:04" class="slide cap6-s" data-section="make" data-title="Gen AI 能做什麼">
+  <p class="kicker r">Gen AI · 能力卡</p>
+  <h2 class="r">AI 能力 ＋ 你的 HMW ＝ 點子</h2>
+  <ol class="cap6">
+    <li class="sticky b step"><h3><em>A</em>分析大量資料</h3><p>從一大堆文字、數字裡找出規律</p><p class="ex">找出你最常睡過頭的是星期幾</p></li>
+    <li class="sticky b step"><h3><em>B</em>具脈絡的對話</h3><p>記得前面講過什麼，能一來一往地聊</p><p class="ex">睡前陪你聊兩句，提醒該放下手機</p></li>
+    <li class="sticky b step"><h3><em>C</em>個人化推薦</h3><p>依每個人的習慣，給不一樣的建議</p><p class="ex">依你的作息，推薦最適合的上床時間</p></li>
+    <li class="sticky b step"><h3><em>D</em>生成內容</h3><p>寫文字、畫圖、做簡報、寫程式</p><p class="ex">生成一段專屬的起床音樂</p></li>
+    <li class="sticky b step"><h3><em>E</em>虛擬人物與合成資料</h3><p>扮演使用者、產生測試用的資料</p><p class="ex">扮演室友，模擬叫你起床的對話</p></li>
+    <li class="sticky b step"><h3><em>F</em>避免安全風險</h3><p>提早發現異常，提醒可能的風險</p><p class="ex">快遲到時，提早通知你出門</p></li>
+  </ol>
+</section>
+
+<section data-at="15:05" class="slide bme-cover" data-section="make" data-title="Be My Eyes 0：案例封面">
+  <div class="bme-copy">
+    <p class="kicker r">Case · AI 怎麼幫上忙</p>
+    <h2 class="r">Be My Eyes</h2>
+    <p class="lead r">一個幫視障者「借一雙眼睛」的 App</p>
+  </div>
+  <div class="bme-shots">
+    <figure class="bme-shot r"><img src="assets/img/bme/bme-1.jpg" alt="Be My Eyes App 畫面：一鍵撥給志工"><figcaption>一鍵找志工視訊</figcaption></figure>
+    <figure class="bme-shot r2 r"><img src="assets/img/bme/bme-2.jpg" alt="Be My AI 畫面：拍照後 AI 描述標籤內容"><figcaption>Be My AI：拍照後 AI 描述</figcaption></figure>
+  </div>
+</section>
+
+<section data-at="15:05" class="slide bme-s" data-section="make" data-title="Be My Eyes 1：痛點">
+  <div class="bme-copy">
+    <p class="kicker r">Case · Be My Eyes</p>
+    <h2 class="r">看不到藥罐上的字，<br>只能等人幫忙</h2>
+    <p class="line step">視障者要確認信件、藥罐上的字，以前只能等志工視訊幫忙念</p>
+    <p class="line step">有些私人的東西，也不好意思念給陌生人聽</p>
+    <p class="ask step"><small>問台下</small>如果是你，會希望怎麼被幫忙？</p>
+  </div>
+  <div class="phone"><div class="scr wait"><p class="st">視訊通話</p><div class="ring"><i></i><i></i><i></i></div><p class="t">正在幫你找志工⋯⋯</p><p class="s">請稍候</p></div></div>
+</section>
+
+<section data-at="15:06" class="slide bme-s" data-section="make" data-title="Be My Eyes 2：AI 怎麼幫">
+  <div class="bme-copy">
+    <p class="kicker r">AI 能力 · D 生成內容 ＋ B 具脈絡的對話</p>
+    <h2 class="r">拍張照，<br>AI 說給你聽</h2>
+    <p class="line step">AI 看照片，描述上面寫了什麼</p>
+    <p class="line step">還能一直追問，像有人在旁邊陪你看</p>
+  </div>
+  <div class="phone"><div class="scr ai"><div class="cam"><svg viewBox="0 0 120 150" aria-hidden="true"><rect x="38" y="6" width="44" height="22" rx="6" fill="#f8fafc"/><rect x="26" y="26" width="68" height="112" rx="16" fill="#fb923c"/><rect x="34" y="54" width="52" height="52" rx="6" fill="#fff"/><path d="M42 66h36M42 76h28M42 86h32M42 96h20" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/></svg></div><p class="msg ai step">這是一罐止痛藥。標籤寫：每 6 小時吃 1 顆。</p><p class="msg me step">一天最多可以吃幾顆？</p><p class="msg ai step">標籤寫：一天不超過 4 顆。</p><p class="demo">示意畫面</p></div></div>
+</section>
+
+<section data-at="15:07" class="slide intro-s bme-flow" data-section="make" data-title="Be My Eyes 拆解">
+  <p class="kicker r">拆解 · 這個點子是怎麼想出來的？</p>
+  <h2 class="r">從同理心地圖，到 AI 點子</h2>
+  <ol class="ibox flow-arrows" style="--n:4">
+    <li class="glass step"><em>1 同理心地圖</em><h3>找出感受</h3><p class="ex">說：「可以幫我念一下嗎？」</p><p class="ex">感受：不好意思一直麻煩別人</p></li>
+    <li class="glass step"><em>2 HMW</em><h3>換個問法</h3><p class="ex">我們可以如何讓視障者不用麻煩別人，也能確認身邊的資訊？</p></li>
+    <li class="glass step"><em>3 能力卡</em><h3>抽卡配對</h3><p class="ex">D 生成內容：看圖說話</p><p class="ex">B 具脈絡的對話：可以追問</p></li>
+    <li class="glass step hl"><em>4 點子</em><h3>拍照，AI 念給你聽</h3><p class="ex">看不懂還能一直追問</p></li>
+  </ol>
+  <p class="intro-tip step">AI 解決的不只是「看不到」，還有<b>「不想麻煩別人」的感受</b></p>
+  <p class="bridge step">換你們：從<b>地圖上的感受 → HMW</b>，先自己想，<b>再抽能力卡</b></p>
+</section>
+
+<section data-at="15:09" class="slide task" data-section="make" data-title="練習 6：先自己想">
+  <div class="task-copy">
+    <div class="mk-prog r"><i class="cur"></i><i class=""></i><i class=""></i><span>Make 1 / 3</span></div>
+    <p class="topic-bar r"><b>題目</b>作業總是拖到截止前一晚才開始做</p>
+    <p class="kicker r">Practice 6 · 第一輪・每個人</p>
+    <h2 class="r">先不看卡，<br>自己想</h2>
+    <p class="lead r hide-run">一張便利貼一個點子，先求多，不批評</p>
+    <ol class="steps notes-color tight  r"><li data-phase="180"><i class="pi pk"></i><b>寫上 HMW</b>最高票 HMW 寫在 A3 背面最上面</li><li data-phase="150"><i class="pi pk"></i><b>自己想</b>不看卡、不用 AI，每人至少 2 張（3 分）</li></ol>
+    <figure class="paper-fig r"><svg viewBox="0 0 320 160" width="320" height="160" aria-hidden="true"><rect x="2" y="2" width="316" height="156" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><rect x="12" y="10" width="296" height="22" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" opacity="1"/><rect x="14" y="46" width="50" height="42" rx="4" fill="#f9a8d4" opacity="1"/><rect x="74" y="46" width="50" height="42" rx="4" fill="#f9a8d4" opacity="1"/><rect x="134" y="46" width="50" height="42" rx="4" fill="#f9a8d4" opacity="1"/><rect x="194" y="46" width="50" height="42" rx="4" fill="#f9a8d4" opacity="1"/><rect x="254" y="46" width="50" height="42" rx="4" fill="#f9a8d4" opacity="1"/><rect x="14" y="100" width="50" height="42" rx="4" fill="#f9a8d4" opacity="1"/><rect x="74" y="100" width="50" height="42" rx="4" fill="#f9a8d4" opacity="1"/><rect x="134" y="100" width="50" height="42" rx="4" fill="#f9a8d4" opacity="1"/><rect x="194" y="100" width="50" height="42" rx="4" fill="#f9a8d4" opacity="1"/><rect x="254" y="100" width="50" height="42" rx="4" fill="#f9a8d4" opacity="1"/><circle cx="158" cy="56" r="7" fill="#ef4444"/></svg><figcaption><b>A3 背面</b>最高票 HMW 寫上面<br>一張一個點子，用了卡就寫代號</figcaption></figure>
+  </div>
+  <div class="task-side">
+    
+    <div class="timer sm r" data-timer="180" data-label="練習 6：先自己想"></div>
+    <div class="task-btns r"><button type="button" data-reset>倒數重來</button></div>
+  </div>
+</section>
+
+<section data-at="15:12" class="slide task" data-section="make" data-title="練習 6：抽卡再想">
+  <div class="task-copy">
+    <div class="mk-prog r"><i class="cur"></i><i class=""></i><i class=""></i><span>Make 1 / 3</span></div>
+    <p class="topic-bar r"><b>題目</b>作業總是拖到截止前一晚才開始做</p>
+    <p class="kicker r">Practice 6 · 第二輪・每個人</p>
+    <h2 class="r">抽一張能力卡，<br>再想一輪</h2>
+    <ol class="steps notes-color tight  r"><li data-phase="420"><i class="pi pk"></i><b>抽卡＋AI</b>每人掃 QR code 線上抽一張卡，請 AI 一起想，好的才抄上便利貼（5 分）</li><li data-phase="120"><i class="pi rd"></i><b>選一個</b>每人 1 個紅點（2 分）</li></ol>
+    <div class="p6-tools r"><button type="button" class="cap-open">AI 能力卡 <small>六張一起看</small></button><button type="button" class="qr-open">QR code：線上抽卡・AI prompt</button><div class="qr-pair" hidden><div class="qr-mini glass"><div class="qr" data-qr-url="https://luyiju-design.github.io/nccu-design-workshop/cards.html"></div><p><b>① 線上抽卡</b>每人抽一張</p></div><div class="qr-mini glass"><div class="qr" data-qr-prompt="idea"></div><p><b>② 請 AI 一起想</b>掃我複製 prompt</p></div></div></div>
+  </div>
+  <div class="task-side">
+    <div class="timer sm r" data-timer="420" data-label="練習 6：抽卡再想"></div>
+    <div class="task-btns r"><button type="button" data-reset>倒數重來</button></div>
+  </div>
+</section>
+
+<section data-at="15:19" class="slide intro-s story3-s" data-section="make" data-title="說明：AI 故事版">
+  <p class="kicker r">Storyboard · 四格漫畫・例：剛剛的 Be My Eyes</p>
+  <h2 class="r">四格，說完一個故事</h2>
+  <ol class="comic4">
+    <li class="glass step"><span class="no">1</span><h3>日常</h3><p class="q">誰遇到什麼事？</p><p class="eg"><small>例</small>想確認藥罐上的字</p></li>
+    <li class="glass step"><span class="no">2</span><h3>困擾</h3><p class="q">卡在哪？感受如何？</p><p class="eg"><small>例</small>只能等志工幫忙</p></li>
+    <li class="glass step hl"><span class="no">3</span><h3>點子</h3><p class="q">用了哪張能力卡？</p><p class="eg"><small>例</small>拍張照，AI 念給你聽</p></li>
+    <li class="glass step"><span class="no">4</span><h3>結果</h3><p class="q">主角有什麼改變？</p><p class="eg"><small>例</small>不用等人就能確認</p></li>
+  </ol>
+  <div class="howbar step"><b>不用自己寫指令</b><ol><li>掃 QR code</li><li>回答 <em>6 題</em></li><li>複製指令，貼到 AI 畫出四格</li></ol></div>
+</section>
+
+<section data-at="15:20" class="slide task" data-section="make" data-title="練習 7：AI 故事版">
+  <div class="task-copy">
+    <div class="mk-prog r"><i class="on"></i><i class="cur"></i><i class=""></i><span>Make 2 / 3</span></div>
+    <p class="topic-bar r"><b>題目</b>作業總是拖到截止前一晚才開始做</p>
+    <p class="kicker r">Practice 7 · 全組一起</p>
+    <h2 class="r">用 AI 畫成<br>四格漫畫</h2>
+    <ol class="steps notes-color tight  r"><li data-phase="720"><i class="pi b"></i><span class="clw"><span class="cl">全組討論，</span><span class="cl">掃 QR code 回答 6 題，</span><span class="cl">產生指令（4 分）</span></span></li><li data-phase="480"><i class="pi b"></i><span class="clw"><span class="cl">一人用 ChatGPT、一人用 Gemini 畫，</span><span class="cl">挑最好的一張（6 分）</span></span></li><li data-phase="120"><i class="pi b"></i><span class="clw"><span class="cl">不對就改一句重畫；畫不出來就手繪四格（2 分）</span></span></li></ol>
+    <div class="qr-mini glass r"><div class="qr" data-qr-url="https://luyiju-design.github.io/nccu-design-workshop/story.html"></div><p><b>掃我產生指令</b>回答 6 題，複製貼到 AI</p></div>
+  </div>
+  <div class="task-side">
+    <div class="timer sm r" data-timer="720" data-label="練習 7：AI 故事版"></div>
+    <div class="task-btns r"><button type="button" data-reset>倒數重來</button></div>
+  </div>
+</section>
+
+<section data-at="15:32" class="slide intro-s why-test-s" data-section="make" data-title="說明：為什麼要測試">
+  <p class="kicker r">Test · 為什麼要測試</p>
+  <h2 class="r">做出來，給別人試，<br>才知道哪裡要改</h2>
+  <ol class="ibox" style="--n:3">
+    <li class="glass step"><em>1</em><h3>自己看都很清楚</h3><p>你們太熟自己的點子，看不出哪裡別人會卡住</p></li>
+    <li class="glass step"><em>2</em><h3>找沒參與的人</h3><p>真正的使用者不在現場，先請隔壁組來試</p></li>
+    <li class="glass step hl"><em>3</em><h3>被問倒是好事</h3><p>問倒的地方，就是下一版要改的</p></li>
+  </ol>
+  <p class="intro-tip step">這就是 The Loop：做出來（Make）→ 再回去聽使用者（Observe）</p>
+</section>
+
+<section data-at="15:33" class="slide intro-s test-s" data-section="make" data-title="說明：跨組測試">
+  <p class="kicker r">Test · 跨組快速問答・1↔2、3↔4、5↔6</p>
+  <h2 class="r">找沒參與的人，<br>當使用者來問</h2>
+    <ol class="ibox flow-arrows" style="--n:4">
+    <li class="glass step"><em>步驟 1・2 分鐘</em><h3>派兩人過去</h3><p>一人講四格，不解釋<br>一人用黃色便利貼記</p></li>
+    <li class="glass step"><em>步驟 2・3 分鐘</em><h3>對方組提問</h3><p>每人先說一句：<br>「我看懂的是⋯」<br>再照角色問一題</p></li>
+    <li class="glass step"><em>步驟 3・2 分鐘</em><h3>回組分享</h3><p>把記下的卡關點<br>念給組員聽</p></li>
+    <li class="glass step hl"><em>步驟 4・1 分鐘</em><h3>決定改哪裡</h3><p>挑一個最重要的，<br>上台時講出來</p></li>
+  </ol>
+  <div class="ask-roles step"><p class="ar-h">提問的人<br>一人一個角色</p><ol>
+    <li><b>第一次用的人</b><span>「第一步要做什麼？」</span></li>
+    <li><b>現在的我</b><span>「比現在好在哪？」</span></li>
+    <li><b>擔心的人</b><span>「我會擔心⋯」</span></li>
+    <li><b>用過類似的人</b><span>「我之前用過類似的⋯」</span></li>
+  </ol><p class="ar-rule">講的人被問只說：<b>「謝謝，我記下來」</b></p></div>
+</section>
+
+<section data-at="15:34" class="slide task" data-section="make" data-title="練習 8：跨組測試">
+  <div class="task-copy">
+    <div class="mk-prog r"><i class="on"></i><i class="on"></i><i class="cur"></i><span>Make 3 / 3</span></div>
+    <p class="kicker r">Test · 跨組快速問答</p>
+    <h2 class="r">派兩人到隔壁組，<br>請他們當使用者</h2>
+    <ol class="steps notes-color tight  r"><li data-phase="300"><i class="pi b"></i><span class="clw"><span class="cl">派兩人到隔壁組：</span><span class="cl">一人講四格，</span><span class="cl">一人記（2 分）</span></span></li><li data-phase="180"><i class="pi b"></i><span class="clw"><span class="cl">對方組每人先說「我看懂的是⋯」，</span><span class="cl">再照角色各問一題（3 分）</span></span></li></ol>
+    <details class="cheat fold"><summary class="cheat-h">當使用者，可以這樣問</summary><div class="cheat-body"><p class="ask-first">先說一句：「我看懂的是⋯」</p><ul class="ask-grid"><li><b>第一次用的人</b><span>「第一步要做什麼？」<br>「哪一格我看不懂？」<br>「要先下載或註冊嗎？」</span></li><li><b>現在的我</b><span>「比我現在的做法好在哪？」<br>「會多花時間嗎？」<br>「我為什麼要換？」</span></li><li><b>擔心的人</b><span>「我會擔心⋯」<br>「出錯了怎麼辦？」<br>「我的資料會被看到嗎？」</span></li><li><b>用過類似的人</b><span>「我用過類似的，<br>　後來沒用，因為⋯」<br>「上次很累的時候，<br>　我根本不會打開⋯」</span></li></ul><p class="ask-rule">講的人只說「謝謝，我記下來」</p></div></details>
+  </div>
+  <div class="task-side">
+    <div class="timer sm r" data-timer="300" data-label="練習 8：跨組測試"></div>
+    <div class="task-btns r"><button type="button" data-reset>倒數重來</button></div>
+  </div>
+</section>
+
+<section data-at="15:39" class="slide task" data-section="make" data-title="練習 8：收意見再改">
+  <div class="task-copy">
+    <div class="mk-prog r"><i class="on"></i><i class="on"></i><i class="cur"></i><span>Make 3 / 3</span></div>
+    <p class="kicker r">Test · 回原組・全組一起</p>
+    <h2 class="r">把聽到的意見，<br>改進四格裡</h2>
+    <p class="lead r hide-run">上台要講：「原本以為⋯，測試後發現⋯，所以改成⋯」</p>
+    <ol class="steps notes-color tight  r"><li data-phase="180"><i class="pi y"></i><b>念出來</b>記錄的人把卡關點念給組員聽（1 分）</li><li data-phase="120"><i class="pi y"></i><b>挑一個改</b>改在四格上，或掃 QR code 重畫（2 分）</li></ol>
+    <div class="qr-mini glass r"><div class="qr" data-qr-url="https://luyiju-design.github.io/nccu-design-workshop/story.html"></div><p><b>要重畫就掃我</b>改答案，<br>重新產生指令</p></div>
+  </div>
+  <div class="task-side">
+    <div class="timer sm r" data-timer="180" data-label="練習 8：收意見再改"></div>
+    <div class="task-btns r"><button type="button" data-reset>倒數重來</button></div>
+  </div>
+</section>
+
+<section data-at="15:42" class="slide share-s" data-section="playback" data-title="分享成果照片">
+  <div class="share-copy">
+    <p class="kicker r">Share · 上台前先上傳</p>
+    <h2 class="r">把四格漫畫<br>傳到共用相簿</h2>
+    <ol class="guess3 share-steps">
+      <li class="r"><b>1</b>每組派一個人，存好四格漫畫</li>
+      <li class="r"><b>2</b>掃右邊的 QR code，按「＋」加入相片</li>
+      <li class="r"><b>3</b>拍照時把組別牌一起入鏡，上台直接投影</li>
+    </ol>
+  </div>
+  <figure class="share-qr glass r"><div class="qr" data-qr-url="https://photos.app.goo.gl/DZLJtgeqSxCGUVVj8"></div><figcaption>掃我上傳照片</figcaption></figure>
+</section>
+
+<section data-at="15:44" class="slide task" data-section="playback" data-title="成果分享：各組上台">
+  <div class="task-copy">
+    <p class="kicker r">Playback · 6 組上台</p>
+    <h2 class="r">每組 2 分鐘，<br>照這個順序講</h2>
+    <ol class="steps notes-color tight pitch r"><li><i class="pi y"></i><b>起</b>使用者是誰，遇到什麼事</li><li><i class="pi g"></i><b>承</b>我們做了什麼</li><li><i class="pi b"></i><b>轉</b>「原本以為⋯，測試後發現⋯，所以改成⋯」</li><li><i class="pi y"></i><b>合</b>帶來什麼效益與影響</li></ol>
+  </div>
+  <div class="task-side">
+    
+    <div class="timer sm r" data-timer="120" data-label="成果分享：各組上台"></div>
+    <div class="task-btns r"><button type="button" data-reset>倒數重來</button></div>
+  </div>
+</section>
+
+<section data-at="15:56" class="slide recapA-s" data-section="close" data-title="回顧 A：無限符號">
+  <p class="kicker r">回顧 · 今天走了一圈 The Loop</p>
+  <h2 class="r">先理解人，<br>再解決問題</h2>
+  <div class="ra-loop r">
+    <svg class="ra-svg" viewBox="0 0 1200 380" aria-hidden="true">
+      <defs><linearGradient id="raG" x1="0" x2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset=".5" stop-color="#22c55e"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
+      <path id="raPath" d="M600,150 C700,40 1000,40 1000,150 C1000,260 700,260 600,150 C500,40 200,40 200,150 C200,260 500,260 600,150 Z" fill="none" stroke="url(#raG)" stroke-width="12" stroke-linecap="round" opacity=".85"/>
+      <circle r="13" fill="#fff" stroke="#7c3aed" stroke-width="6"><animateMotion dur="8s" repeatCount="indefinite" rotate="auto"><mpath href="#raPath"/></animateMotion></circle>
+      <circle cx="200" cy="150" r="18" fill="#fff" stroke="#f59e0b" stroke-width="7"/><circle cx="600" cy="150" r="18" fill="#fff" stroke="#22c55e" stroke-width="7"/><circle cx="1000" cy="150" r="18" fill="#fff" stroke="#3b82f6" stroke-width="7"/>
+    </svg>
+    <div class="ra-card o glass step" style="left:200px"><svg viewBox="0 0 120 80" width="150" height="100" aria-hidden="true"><rect x="2" y="2" width="116" height="76" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><path d="M60 4v72M4 40h112" stroke="#cbd5e1" stroke-width="2"/><rect x="14" y="10" width="16" height="13" rx="2" fill="#fde68a"/><rect x="34" y="14" width="16" height="13" rx="2" fill="#fde68a"/><rect x="74" y="10" width="16" height="13" rx="2" fill="#fde68a"/><rect x="94" y="16" width="16" height="13" rx="2" fill="#fde68a"/><rect x="16" y="48" width="16" height="13" rx="2" fill="#fde68a"/><rect x="38" y="54" width="16" height="13" rx="2" fill="#fde68a"/><rect x="76" y="50" width="16" height="13" rx="2" fill="#fde68a"/><rect x="96" y="56" width="16" height="13" rx="2" fill="#fde68a"/><ellipse cx="94" cy="58" rx="20" ry="11" fill="none" stroke="#172733" stroke-width="2"/><circle cx="60" cy="40" r="7" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/></svg><em>Observe</em><h3>同理心地圖</h3><p>聽見真正的感受</p></div>
+    <div class="ra-card f glass step" style="left:600px"><svg viewBox="0 0 120 80" width="150" height="100" aria-hidden="true"><rect x="6" y="22" width="108" height="36" rx="4" fill="#5eead4" transform="rotate(-4 60 40)"/><g transform="rotate(-4 60 40)" stroke="#115e59" stroke-width="3" stroke-linecap="round" opacity=".6"><path d="M16 35h80M16 46h56"/></g><circle cx="104" cy="22" r="7" fill="#ef4444"/></svg><em>Reflect</em><h3>HMW</h3><p>找對要解的問題</p></div>
+    <div class="ra-card m glass step" style="left:1000px"><svg viewBox="0 0 120 80" width="150" height="100" aria-hidden="true"><rect x="4" y="4" width="54" height="34" rx="4" fill="#fff" stroke="#94a3b8" stroke-width="2"/><circle cx="22" cy="18" r="5" fill="#f59e0b"/><path d="M22 23v9" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/><rect x="62" y="4" width="54" height="34" rx="4" fill="#fff" stroke="#94a3b8" stroke-width="2"/><circle cx="80" cy="18" r="5" fill="#ef4444"/><path d="M80 23v9" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/><rect x="4" y="42" width="54" height="34" rx="4" fill="#fff" stroke="#94a3b8" stroke-width="2"/><circle cx="22" cy="56" r="5" fill="#3b82f6"/><path d="M22 61v9" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/><rect x="62" y="42" width="54" height="34" rx="4" fill="#fff" stroke="#94a3b8" stroke-width="2"/><circle cx="80" cy="56" r="5" fill="#22c55e"/><path d="M80 61v9" stroke="#22c55e" stroke-width="4" stroke-linecap="round"/><path d="M84 18l8-6M88 56l8-4" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/></svg><em>Make</em><h3>四格漫畫</h3><p>做出來，給人試</p></div>
+    <p class="ra-again step">↻ 再一圈：拿著四格漫畫，回去找真正的使用者</p>
+  </div>
+</section>
+
+<section data-at="15:57" class="slide core" data-section="close" data-title="核心句">
+  <div class="core-deco" aria-hidden="true">
+    <div class="ceiling"><span><b class="lo">AI 的天花板</b><b class="hi">被你的想法推高了 ↑</b></span></div>
+    <canvas class="isles far" width="1600" height="900"></canvas>
+    <canvas class="isles main" width="1600" height="900"></canvas>
+    <canvas class="isles near" width="1600" height="900"></canvas>
+    <i class="spark s1">✦</i><i class="spark s2">✦</i><i class="spark s3">✦</i><i class="spark s4">✦</i><i class="spark s5">✦</i><i class="spark s6">✦</i>
+  </div>
+  <p class="kicker r">最後，送給大家一句話</p>
+  <p class="echo-line r"><b>「你的想像力，就是 AI 的天花板」</b></p>
+  <h2 class="big step">讓 AI 動手，<em class="dream">你來動腦</em></h2>
+  <ul class="habits mind step"><li><b>保持好奇心</b></li><li><b>勇敢嘗試</b></li><li><b>享受犯錯</b></li></ul>
+</section>
+
+<section data-at="15:59" class="slide share-s feedback-s" data-section="close" data-title="Feedback Time">
+  <div class="share-copy">
+    <p class="kicker r">Feedback Time</p>
+    <h2 class="r">感謝同學們參與今天的<br>IBM Technology Salon<br>數位創新沙龍！</h2>
+    <p class="lead r">花 <b>5–10 分鐘</b>，告訴我們<br>你對課程的想法與建議</p>
+  </div>
+  <figure class="share-qr glass r"><img src="assets/img/salon-feedback-qr.png" alt="課程回饋問卷"><figcaption>請掃描我</figcaption></figure>
+</section>
+
+</main>
+
+<footer class="chrome" aria-hidden="true"><span>© IBM Consulting</span><span class="chrome-r"><span class="pace" id="pace" hidden><small>預計</small><span id="paceTime"></span></span><span id="pageNo"></span></span></footer>
+<div class="results" id="results" hidden>
+  <iframe id="resultsFrame" title="即時投票結果"></iframe>
+  <form class="setup glass" id="resultsSetup" hidden>
+    <h3>貼上投票主持人網址</h3>
+    <p>網址含主持人金鑰，只會存在這台電腦的瀏覽器裡。</p>
+    <input id="hostUrl" type="text" placeholder="https://live-poll.luju.workers.dev/host?key=…" required>
+    <button class="pill" type="submit">開啟</button>
+  </form>
+  <button class="close pill" id="resultsClose" type="button">關閉 <kbd>Esc</kbd></button>
+</div>
+<div class="overview" id="overview" hidden>
+  <header class="ov-head"><h2>所有投影片</h2><p>點一張跳過去 · 方向鍵選擇、Enter 前往 · <kbd>G</kbd> 或 <kbd>Esc</kbd> 關閉</p><button class="pill" id="ovClose" type="button">關閉</button></header>
+  <div class="ov-body" id="ovBody"></div>
+</div>
+<div class="help glass" id="help" hidden>
+  <h3>快捷鍵</h3>
+  <dl>
+    <dt>→ / 空白 / PageDown</dt><dd>下一步（倒數頁會先開始計時）</dd>
+    <dt>← / PageUp</dt><dd>上一步</dd>
+    <dt>G</dt><dd>所有投影片目錄，點一張就跳過去</dd>
+    <dt>P</dt><dd>開啟／關閉講者視窗（在講者視窗裡按 P 也會關閉）</dd>
+    <dt>T</dt><dd>顯示／隱藏角落的節奏計時</dd>
+    <dt>V</dt><dd>即時投票結果</dd>
+    <dt>Enter</dt><dd>倒數：開始／暫停　影片：播放／暫停</dd>
+    <dt>+ / −</dt><dd>倒數加減一分鐘，0 重設（重設後按 → 重新開始）</dd>
+        <dt>F / Esc</dt><dd>進入／離開全螢幕（移動滑鼠，左上角也有離開按鈕）</dd>
+    <dt>S</dt><dd>講者計時歸零重來</dd>
+  </dl>
+</div>
+
+<script src="assets/vendor/qrcode.js"></script>
+<script src="assets/deck.js?v=27"></script>
+<script src="assets/vendor/three.min.js"></script>
+<script src="assets/cover-neon.js?v=12"></script>
+<script src="assets/chapter-3d.js?v=3"></script>
+<script src="assets/core-isles.js?v=5"></script>
+<script src="assets/vignettes.js?v=13"></script>
+<script src="assets/nccu.js?v=29"></script>
+</body>
+</html>

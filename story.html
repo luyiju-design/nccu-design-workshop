@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四格漫畫指令產生器</title>
+<style>
+:root { --ink: #172733; --ink-2: #3a4a5e; --ink-3: #64748b; --blue: #2563eb; --violet: #7c3aed; --bg: #eef3fa; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(120% 80% at 50% 0%, #dbe6f7, #f6f8fb 70%); background-color: var(--bg); color: var(--ink); font: 16px/1.6 "Noto Sans TC", "PingFang TC", system-ui, sans-serif; padding: 24px 16px 40px; }
+main { max-width: 560px; margin: 0 auto; }
+h1 { margin: 0; font-size: 24px; }
+.lead { margin: 4px 0 0; color: var(--ink-2); font-size: 15px; }
+.bar { margin: 18px 0 0; height: 8px; border-radius: 99px; background: #dbe3ef; overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #6366f1, #8b5cf6, #ec4899); transition: width .4s ease; }
+.step-no { margin: 10px 0 0; font-size: 14px; font-weight: 800; color: var(--violet); }
+.card { margin-top: 10px; padding: 22px 20px; border-radius: 24px; background: #fff; box-shadow: 0 20px 40px -20px rgba(49, 46, 129, .35); }
+.q { margin: 0; font-size: 21px; font-weight: 900; line-height: 1.4; }
+.help { margin: 6px 0 0; font-size: 14px; color: var(--ink-3); }
+textarea { width: 100%; margin-top: 14px; min-height: 96px; padding: 12px 14px; border: 2px solid #cbd5e1; border-radius: 14px; font: 600 17px/1.5 inherit; font-family: inherit; color: var(--ink); resize: vertical; }
+textarea:focus { outline: none; border-color: var(--violet); }
+.ex { margin: 10px 0 0; font-size: 14px; color: var(--ink-3); }
+.ex b { color: var(--ink-2); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.chips button { padding: 10px 14px; border: 2px solid #e2e8f0; border-radius: 99px; background: #f8fafc; font: 700 15px/1 inherit; font-family: inherit; color: var(--ink); cursor: pointer; min-height: 44px; }
+.chips button.on { border-color: var(--violet); background: #f5f3ff; color: var(--violet); }
+.nav { display: flex; gap: 10px; margin-top: 16px; }
+.nav button { flex: 1; min-height: 50px; border: 0; border-radius: 99px; font: 800 17px/1 inherit; font-family: inherit; cursor: pointer; }
+#prev { background: #fff; color: var(--ink-2); box-shadow: 0 6px 14px rgba(23, 39, 51, .1); }
+#next { background: var(--ink); color: #fff; }
+#next:disabled { opacity: .4; }
+pre { margin: 14px 0 0; white-space: pre-wrap; padding: 16px; border-radius: 14px; background: #f5f3ff; font: 600 16px/1.65 inherit; font-family: inherit; color: var(--ink); }
+.done-tip { margin: 12px 0 0; font-size: 15px; color: var(--ink-2); }
+.done-tip li { margin-top: 4px; }
+#copy { background: var(--violet); color: #fff; }
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>四格漫畫指令產生器</h1>
+  <p class="lead">一題一題回答，最後會產生一段指令，貼到 AI 就能畫出你們的四格漫畫。</p>
+  <div class="bar"><i id="bar"></i></div>
+  <p class="step-no" id="stepNo"></p>
+
+  <section class="card" id="ask">
+    <p class="q" id="q"></p>
+    <p class="help" id="help"></p>
+    <textarea id="ans" placeholder="在這裡輸入"></textarea>
+    <div class="chips hidden" id="chips"></div>
+    <p class="ex" id="ex"></p>
+  </section>
+
+  <section class="card hidden" id="result">
+    <p class="q">完成！複製下面這段，貼到你的 AI</p>
+    <pre id="prompt"></pre>
+    <ul class="done-tip">
+      <li>畫出來不對：改一句說明，再請 AI 重畫一次</li>
+      <li>超過 3 分鐘畫不出來：直接手繪四格</li>
+      <li>畫好了：存到手機，跨組測試和上台時用</li>
+    </ul>
+  </section>
+
+  <div class="nav">
+    <button type="button" id="prev">上一題</button>
+    <button type="button" id="next">下一題</button>
+  </div>
+</main>
+
+<script>
+const QS = [
+  { k: "who", q: "主角是誰？", help: "寫出年齡、身分和外型，AI 才畫得出同一個人", ex: "例：一位 20 歲的女大學生，短髮、戴圓框眼鏡、穿帽 T" },
+  { k: "where", q: "故事發生在哪裡、什麼時候？", help: "地點＋時間", ex: "例：宿舍房間，早上七點半" },
+  { k: "pain", q: "第 1、2 格：主角遇到什麼困擾？", help: "從你們同理心地圖上的「感受」挑一個", ex: "例：鬧鐘響了按掉又睡回去，醒來發現快遲到，很慌張" },
+  { k: "idea", q: "第 3 格：你們的點子怎麼幫忙？", help: "用了哪張 AI 能力卡、主角怎麼用", ex: "例：AI 室友前一晚陪主角聊兩句，提醒該放下手機睡覺" },
+  { k: "after", q: "第 4 格：用了之後，主角有什麼改變？", help: "寫出主角的表情或心情", ex: "例：主角準時醒來，悠閒地吃早餐出門" },
+  { k: "style", q: "要什麼畫風？", help: "點一個，或自己輸入", ex: "", chips: ["簡單插畫風", "日系動畫風", "美式漫畫風", "黏土風", "水彩繪本風"] },
+];
+const $ = (id) => document.getElementById(id);
+const ans = {};
+let i = 0;
+function render() {
+  const done = i >= QS.length;
+  $("bar").style.width = `${Math.round((Math.min(i, QS.length) / QS.length) * 100)}%`;
+  $("ask").classList.toggle("hidden", done);
+  $("result").classList.toggle("hidden", !done);
+  $("prev").classList.toggle("hidden", i === 0);
+  if (done) {
+    $("stepNo").textContent = "完成";
+    $("prompt").textContent = build();
+    $("next").textContent = "複製指令"; $("next").id = "next"; $("next").disabled = false;
+    return;
+  }
+  const s = QS[i];
+  $("stepNo").textContent = `第 ${i + 1} 題 / 共 ${QS.length} 題`;
+  $("q").textContent = s.q; $("help").textContent = s.help;
+  $("ex").innerHTML = s.ex ? s.ex.replace(/^例：/, "<b>例：</b>") : "";
+  $("ans").value = ans[s.k] || "";
+  const chips = $("chips");
+  chips.classList.toggle("hidden", !s.chips);
+  chips.innerHTML = (s.chips || []).map((c) => `<button type="button" class="${ans[s.k] === c ? "on" : ""}">${c}</button>`).join("");
+  [...chips.children].forEach((b) => b.addEventListener("click", () => { $("ans").value = b.textContent; [...chips.children].forEach((x) => x.classList.toggle("on", x === b)); check(); }));
+  $("next").textContent = i === QS.length - 1 ? "產生指令" : "下一題";
+  check();
+  $("ans").focus({ preventScroll: true });
+}
+function check() { $("next").disabled = !$("ans").value.trim(); }
+function build() {
+  const a = (k) => (ans[k] || "").trim().replace(/[。．.]$/, "");
+  return `請畫一張四格漫畫（2×2 排列），四格都是同一個主角、同一種畫風。
+主角：${a("who")}。
+場景：${a("where")}。
+第 1 格：主角在日常生活中，${a("pain")}。
+第 2 格：困擾越來越嚴重，主角的表情很明顯感到困擾。
+第 3 格：${a("idea")}。
+第 4 格：${a("after")}。
+畫風：${a("style")}。
+畫面裡不要有任何文字或對話框。`;
+}
+$("ans").addEventListener("input", check);
+$("next").addEventListener("click", async () => {
+  if (i >= QS.length) {
+    const t = $("prompt").textContent;
+    try { await navigator.clipboard.writeText(t); $("next").textContent = "已複製，貼到 AI 吧"; }
+    catch { const r = document.createRange(); r.selectNodeContents($("prompt")); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); $("next").textContent = "已選取，請按複製"; }
+    return;
+  }
+  ans[QS[i].k] = $("ans").value.trim();
+  i++; render(); window.scrollTo(0, 0);
+});
+$("prev").addEventListener("click", () => { if (i < QS.length) ans[QS[i].k] = $("ans").value.trim(); i = Math.max(0, i - 1); render(); });
+render();
+</script>
+</body>
+</html>

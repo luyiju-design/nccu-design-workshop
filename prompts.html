@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 小抄</title>
+<style>
+:root { --ink: #172733; --ink-2: #3a4a5e; --blue: #1f4fa8; --y: #f7d64a; --g: #8fd69a; --b: #8cc0f3; --bg: #eef3fa; }
+* { box-sizing: border-box; }
+body { margin: 0; background: linear-gradient(180deg, #d5e3f3, #f6f8fb 60%); background-color: var(--bg); color: var(--ink); font: 16px/1.6 "Noto Sans TC", "PingFang TC", system-ui, sans-serif; padding: 24px 16px 48px; }
+main { max-width: 640px; margin: 0 auto; display: grid; gap: 22px; }
+h1 { margin: 0; font-size: 26px; }
+.lead { margin: 0; color: var(--ink-2); }
+section { padding: 22px 20px; box-shadow: 0 18px 30px -18px rgba(60, 45, 0, .4); scroll-margin-top: 16px; }
+section.y { background: var(--y); } section.g { background: var(--g); } section.b { background: var(--b); }
+h2 { margin: 0 0 4px; font-size: 20px; }
+.when { margin: 0 0 12px; font-size: 14px; font-weight: 700; opacity: .7; }
+pre { margin: 0; white-space: pre-wrap; font: 600 17px/1.6 "Noto Sans TC", system-ui, sans-serif; background: rgba(255, 255, 255, .75); padding: 14px 16px; border-radius: 10px; }
+button { margin-top: 12px; font: 700 16px/1 system-ui, sans-serif; padding: 12px 18px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; min-height: 44px; cursor: pointer; }
+.tip { margin: 12px 0 0; font-size: 15px; font-weight: 700; }
+.tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 8px; padding: 10px 0; background: linear-gradient(180deg, #d5e3f3 70%, rgba(213, 227, 243, 0)); }
+.tabs a { flex: 1; text-align: center; padding: 12px 8px; border-radius: 999px; background: rgba(255, 255, 255, .7); color: var(--ink-2); font-weight: 800; font-size: 15px; text-decoration: none; min-height: 44px; }
+.tabs a[aria-current="true"] { background: var(--ink); color: #fff; }
+main > section { display: none; }
+main > section.on { display: block; }
+</style>
+</head>
+<body>
+<main>
+  <h1>AI 小抄</h1>
+  <p class="lead">按「複製」貼到你常用的 AI，把底線的地方換成你們組的內容。AI 給選項，判斷是你的。</p>
+  <nav class="tabs" aria-label="選擇階段"><a href="#reflect">檢查 HMW</a><a href="#idea">一起想點子</a><a href="#make">故事版</a></nav>
+
+  <section class="g" id="reflect">
+    <h2>Reflect：檢查 HMW</h2>
+    <p class="when">AI 檢查 HMW・自己寫完，再請 AI 檢查</p>
+    <pre id="p2">我們訪談發現的根本原因是：＿＿＿＿。
+這是我們自己寫的 HMW（我們可以如何⋯⋯？）：
+1. ＿＿＿＿
+2. ＿＿＿＿
+請逐題檢查：
+・有沒有把解決方法寫進去？
+・範圍會不會太窄（只剩一個答案）或太廣（不知道從哪開始想）？
+每題指出問題，最多給一個改寫建議。不要幫我們想解決方法。</pre>
+    <button type="button" data-copy="p2">複製</button>
+    <p class="tip">做完：AI 的建議不一定對，自己決定要不要改。</p>
+  </section>
+
+  <section class="b" id="idea">
+    <h2>Make：一起想點子</h2>
+    <p class="when">練習 6・每人先自己想 2 個，再來問 AI</p>
+    <pre id="p5">我們要解的問題：我們可以如何＿＿＿＿？
+使用者的感受：＿＿＿＿（從同理心地圖挑一個）
+請用「＿＿」這個 AI 能力（我們抽到的卡）想點子。
+
+1. 先列出 3 個大家最容易想到的做法，標上「太常見」，之後不要用。
+2. 再給 5 個不一樣的點子，每個一句話，形式要不同：
+   一個 App 以外的東西（實體物品、空間、活動）、
+   一個跟朋友或社群有關的、一個像遊戲的、
+   一個反過來做的、一個大膽到有點誇張的。
+3. 每個點子後面說明：它怎麼改善上面那個「感受」。
+不要給提醒、待辦清單、番茄鐘這類點子。</pre>
+    <button type="button" data-copy="p5">複製</button>
+    <p class="tip">做完：挑你覺得最好的寫到便利貼上，不用全抄。還想要更多？追問「再給我 3 個更大膽的」或「把第 2 個跟第 4 個合在一起」。</p>
+  </section>
+
+  <section class="b" id="make">
+    <h2>Make：AI 四格漫畫</h2>
+    <p class="when">練習 7・一題一題回答，自動產生畫圖指令</p>
+    <p><a href="story.html" style="display:inline-block;padding:14px 22px;border-radius:99px;background:#172733;color:#fff;font-weight:800;text-decoration:none">開啟四格漫畫指令產生器</a></p>
+    <p class="tip">回答 6 題 → 複製指令 → 貼到 AI。超過 3 分鐘畫不出來，就直接手繪四格。</p>
+  </section>
+</main>
+<script>
+document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", async () => {
+  const t = document.getElementById(b.dataset.copy).textContent;
+  try { await navigator.clipboard.writeText(t); b.textContent = "已複製"; }
+  catch { const r = document.createRange(); r.selectNodeContents(document.getElementById(b.dataset.copy)); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "已選取，請按複製"; }
+  setTimeout(() => (b.textContent = "複製"), 1800);
+}));
+</script>
+<script>
+// 分頁：掃哪個 QR code（#reflect／#idea／#make）就只顯示那一段
+(() => {
+  const secs = [...document.querySelectorAll("main > section")], tabs = [...document.querySelectorAll(".tabs a")];
+  const show = () => {
+    const id = (location.hash || "#" + secs[0].id).slice(1), hit = secs.find((s) => s.id === id) || secs[0];
+    secs.forEach((s) => s.classList.toggle("on", s === hit));
+    tabs.forEach((t) => t.setAttribute("aria-current", t.getAttribute("href") === "#" + hit.id));
+    window.scrollTo(0, 0);
+  };
+  addEventListener("hashchange", show); show();
+})();
+</script>
+</body>
+</html>
